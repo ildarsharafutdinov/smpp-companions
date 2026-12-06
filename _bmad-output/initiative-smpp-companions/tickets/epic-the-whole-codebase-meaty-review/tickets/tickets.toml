@@ -1,1 +1,77 @@
-# One [[entry]] per v6 story, in v6 order. Migrated from build records + sprint-status.yaml 2026-12-06.
+# Epic 9 children, in build order. Refined at epic inception 2026-12-06 from the v6 split (git 0a9b064) + owner calls of 2026-12-06.
+
+[[entry]]
+id = 1
+type = "story"
+title = "OWASP compliance round"
+description = "The dependency gate reads clean before any review pass: netty and friends bumped, remaining above-gate findings justified and suppressed, accepted risk disclosed on the operator surface."
+verify = "A fresh owasp workflow run reports zero unmitigated above-gate findings and the deployment guide names the accepted-risk channel."
+covers = ["R11"]
+context = ["_bmad-output/initiative-smpp-companions/deferred-work.md"]
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Runbook human walkthrough"
+description = "The owner walks the host-run recipe and all three sandbox use-case runbooks end-to-end; the session preps each run, records every finding in the epic ledger, and applies approved walkthrough-scoped fixes."
+verify = "Every step executes as written or carries a ledgered verdict with evidence; the README reads meaty review."
+covers = ["R4", "R2"]
+context = ["sandbox/README.md", "docs/runbooks.md"]
+after = [1]
+hitl = true
+risk = "low"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Review-prep package and the code read"
+description = "A prep package — change inventory, hot-spot map, risk annotations, reading order — guides the owner's read of every sliced part's code; the trust-model and security-posture probes run inside it, verdicts landing in the epic ledger story 2 created. The owner performs the read."
+verify = "The prep package exists and every part's code read carries ledgered verdicts, the five named probes included."
+covers = ["R1", "R3", "R5", "R6"]
+context = ["_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md", "_bmad-output/initiative-smpp-companions/deferred-work.md"]
+after = [2]
+hitl = true
+risk = "low"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Minimal test set and the code+tests read"
+description = "The minimal test set is determined, then each slice is re-read with its tests — the second pass over the same slices, verdicts in the epic ledger. The owner performs the read."
+verify = "The minimal test set is recorded before the pass starts and every slice carries a code+tests verdict."
+covers = ["R7"]
+context = ["docs/a-1-carrier-test-plan.md"]
+after = [3]
+hitl = true
+risk = "low"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "Remaining-test review"
+description = "Tests outside the minimal set split into simple and complex groups; each group is read and every test ends understood, simplified, or dropped, verdicts in the epic ledger. The owner performs the read."
+verify = "Both groups carry complete read verdicts in the ledger."
+covers = ["R8"]
+after = [4]
+hitl = true
+risk = "low"
+refine = true
+
+[[entry]]
+id = 6
+type = "story"
+title = "English docs review and the Russian-copy drop"
+description = "README, runbooks, and docs are reworked to plain human prose with zero internal spec references, and the Russian copy is deleted with its cross-links cleaned; the owner reads the reworked pages to judge the prose bar."
+verify = "A grep for internal spec ids over README, docs/, and sandbox/ returns nothing, and no .ru.md twin, README.ru.md, or docs/ru/ path remains."
+covers = ["R9", "R10"]
+after = [5]
+hitl = true
+risk = "low"
+refine = true
