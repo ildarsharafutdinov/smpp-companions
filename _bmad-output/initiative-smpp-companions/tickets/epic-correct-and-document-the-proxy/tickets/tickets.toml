@@ -1,0 +1,37 @@
+# One [[entry]] per v6 story, in v6 order. Migrated from build records + sprint-status.yaml 2026-12-06.
+[[entry]]
+id = 1
+type = "story"
+title = "The operator docs surface: config reference, per-mode deployment guide, runbooks, cipher policy (AD-31/OPS-1)"
+description = "The complete AD-31 operator docs surface ships: config reference, per-mode deployment guides, runbooks, cipher-allowlist policy, Mode B warning text."
+verify = "The AD-31 doc set ships complete and reviewed."
+covers = []
+after = []
+hitl = false
+risk = "low"
+v6_key = "6-1-operator-docs-surface"
+
+[[entry]]
+id = 2
+type = "story"
+title = "Composed + packaged-shape conformance: E2E-001, the DockerRig fold, and the journey-widening decision"
+description = "The two-instance forward\u2194reverse flow (E2E-001) and the packaged-shape journey matrix run their final conformance; the DockerRig folds in."
+verify = "COMP-1/REL-3 finals pass on the packaged shapes."
+covers = [12]
+after = []
+hitl = false
+risk = "low"
+v6_key = "6-2-composed-packaged-conformance"
+
+[[entry]]
+id = 3
+type = "story"
+title = "The Kannel sandbox: a real-SMPP docker-compose rig for debugging and correctness proof"
+description = "A repo-local docker-compose rig runs Kannel 1.5.0 on both sides with the packaged proxy as the reverse.mode-b cell."
+verify = "Happy send + DLR round trip, deliver_sm affinity, enquire_link crossing, and fail-closed deny journeys all run in the rig."
+covers = []
+after = []
+hitl = false
+risk = "low"
+v6_key = "6-3-kannel-sandbox"
+

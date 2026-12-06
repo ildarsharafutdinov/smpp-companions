@@ -1,0 +1,13 @@
+# One [[entry]] per v6 story, in v6 order. Migrated from build records + sprint-status.yaml 2026-12-06.
+[[entry]]
+id = 1
+type = "story"
+title = "The performance-validation harness and the published evidence"
+description = "An open-model load rig, a no-crypto baseline, the percentile table, idle-pairs footprint, and JMH bands \u2014 published under the PERF-070/071 gates."
+verify = "\u226510,000 submit_sm/sec (stretch ~25K) with the p50\u2013p99.9 table; 10K idle pairs in <1 GB heap; sub-ms per-PDU latency; JMH bands published."
+covers = []
+after = []
+hitl = false
+risk = "low"
+v6_key = "7-1-perf-validation-harness"
+

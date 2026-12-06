@@ -1,0 +1,64 @@
+# One [[epic]] per v6 epic, in build order. Migrated from epics.md 2026-12-06.
+[[epic]]
+id = 1
+slug = "epic-foundation"
+title = "Foundation \u2014 build substrate, pure SMPP 3.4 codec, and fail-fast configuration"
+covers = [4, 15, 16]
+after = []
+
+[[epic]]
+id = 2
+slug = "epic-transit-smpp-end-to-end"
+title = "Transit SMPP end-to-end \u2014 stateless relay with the A-1 session-affinity smoke test"
+covers = [1, 2, 3]
+after = [{ epic = 1, needs = "build substrate, pure codec, fail-fast config" }]
+
+[[epic]]
+id = 3
+slug = "epic-secure-the-transit"
+title = "Secure the transit \u2014 TLS modes A/B/C and OIDC ROPC password-grant adjudication"
+covers = [5, 6, 7, 8, 9, 10, 11, 12, 13]
+after = [{ epic = 2, needs = "stateless relay + ratified BindCredentialVerifier port" }]
+
+[[epic]]
+id = 4
+slug = "epic-operate-the-proxy-in-production"
+title = "Operate the proxy in production \u2014 structured logs and read-only loopback /metrics"
+covers = [18, 19]
+after = [{ epic = 2, needs = "relay conformance" }, { epic = 3, needs = "TLS + adjudication" }]
+
+[[epic]]
+id = 5
+slug = "epic-ship-both-deploy-shapes"
+title = "Ship both deploy shapes \u2014 runnable JAR and distroless Docker"
+covers = [14, 17]
+after = [{ epic = 4, needs = "production operability" }]
+
+[[epic]]
+id = 6
+slug = "epic-correct-and-document-the-proxy"
+title = "Correct and document the proxy \u2014 the Kannel sandbox, composed conformance, and the operator docs surface"
+covers = []
+after = [{ epic = 5, needs = "packaged shapes" }]
+
+[[epic]]
+id = 7
+slug = "epic-validate-all-performance"
+title = "Validate all performance \u2014 the measurement harness and the published evidence"
+covers = []
+after = [{ epic = 5, needs = "packaged shapes" }]
+
+[[epic]]
+id = 8
+slug = "epic-make-it-observable-and-installable"
+title = "Make it observable and installable \u2014 measurability close-out, sandbox Prometheus, Docker Hub publishing via CI"
+covers = []
+after = [{ epic = 5, needs = "packaged shapes" }, { epic = 6, needs = "Kannel sandbox + operator docs" }]
+
+[[epic]]
+id = 9
+slug = "epic-the-whole-codebase-meaty-review"
+title = "The whole-codebase meaty review \u2014 review prep and the human read"
+covers = []
+after = [{ epic = 8, needs = "closed-out observability + published image" }]
+

@@ -1,0 +1,25 @@
+# One [[entry]] per v6 story, in v6 order. Migrated from build records + sprint-status.yaml 2026-12-06.
+[[entry]]
+id = 1
+type = "story"
+title = "The runnable JAR deploy shape"
+description = "The standalone runnable JAR ships: same config surface, modes, and auth paths as the codebase."
+verify = "java -jar boots every role \u00d7 mode cell from the packaged shape."
+covers = [14]
+after = []
+hitl = false
+risk = "low"
+v6_key = "5-1-runnable-jar"
+
+[[entry]]
+id = 2
+type = "story"
+title = "The distroless Docker deploy shape"
+description = "The distroless image packages the same JAR via jlink (~45\u201366 MB); the Docker-secrets contract is validated end-to-end."
+verify = "The image runs feature-equivalent; the secrets-as-files contract is proven (DEP-1)."
+covers = [14, 17]
+after = []
+hitl = false
+risk = "low"
+v6_key = "5-2-distroless-docker"
+

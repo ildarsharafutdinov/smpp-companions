@@ -1,0 +1,25 @@
+# One [[entry]] per v6 story, in v6 order. Migrated from build records + sprint-status.yaml 2026-12-06.
+[[entry]]
+id = 1
+type = "story"
+title = "Security port contract-shape validation slice (BindCredentialVerifier ratification)"
+description = "The BindCredentialVerifier port is ratified against a real Keycloak ROPC call before the relay consumes it \u2014 Verdict permits, BindCredential shape, cancelHttp() semantics."
+verify = "A real ROPC call against Keycloak 26.x ratifies the contract; cancelHttp() actually aborts the wire call (AC3)."
+covers = []
+after = []
+hitl = false
+risk = "low"
+v6_key = "2-1-security-port-contract-validation-slice"
+
+[[entry]]
+id = 2
+type = "story"
+title = "Stateless relay + A-1 session-affinity smoke (plaintext, always-allow adjudication)"
+description = "A stateless relay relays framed PDUs bidirectionally, DLRs ride the coupled channel pair, and A-1 affinity is smoke-tested against the in-JVM mock SMSC."
+verify = "The A-1 session-affinity smoke passes (AC6) and REL-1 transit integrity holds (AC7)."
+covers = [1, 2, 3, 7]
+after = []
+hitl = false
+risk = "low"
+v6_key = "2-2-stateless-relay-and-a1-session-affinity-smoke"
+

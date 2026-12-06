@@ -1,0 +1,49 @@
+# One [[entry]] per v6 story, in v6 order. Migrated from build records + sprint-status.yaml 2026-12-06.
+[[entry]]
+id = 1
+type = "story"
+title = "Gradle two-module substrate and CI scaffold"
+description = "A two-module Gradle seam (codec + proxy) on pinned JDK 25 with --enable-preview process-wide and a green CI scaffold."
+verify = "Green build on pinned JDK 25 + --enable-preview (AC1)."
+covers = [15, 16, 4]
+after = []
+hitl = false
+risk = "low"
+v6_key = "1-1-gradle-two-module-substrate-and-ci-scaffold"
+
+[[entry]]
+id = 2
+type = "story"
+title = "SMPP 3.4 codec"
+description = "A pure, extractable, conformance-proven and fuzz-hardened SMPP 3.4 codec: length framing, bind-family parser, command_id source of truth."
+verify = "Codec conformance + fuzz suites pass; the command_id catalog is the single source (AC3)."
+covers = [4]
+after = []
+hitl = false
+risk = "low"
+v6_key = "1-2-smpp-3-4-codec"
+
+[[entry]]
+id = 3
+type = "story"
+title = "Config fail-fast matrix (role \u00d7 mode + TLS + secrets + AD-30)"
+description = "The companion.* configuration (role \u00d7 mode matrix, 1:1 routing table, secret FILE PATHS) is validated at startup and fails fast on any ambiguous/insecure/missing cell, Mode B loud-warning included."
+verify = "Startup refuses ambiguous/insecure/missing config with a clear message; AD-30 keys land under companion.memory.* (AC5)."
+covers = [15, 16]
+after = []
+hitl = false
+risk = "low"
+v6_key = "1-3-config-matrix"
+
+[[entry]]
+id = 4
+type = "story"
+title = "Compile-time null-safety enforcement (JSpecify + NullAway gate)"
+description = "Null-safety is a compile-time property across both modules via JSpecify annotations and a NullAway gate."
+verify = "The NullAway gate is green on the mutually compatible selection, JDK 25 / Gradle 9 (AC6)."
+covers = []
+after = []
+hitl = false
+risk = "low"
+v6_key = "1-4-compile-time-null-safety-enforcement"
+

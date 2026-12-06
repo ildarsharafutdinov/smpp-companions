@@ -1,0 +1,49 @@
+# One [[entry]] per v6 story, in v6 order. Migrated from build records + sprint-status.yaml 2026-12-06.
+[[entry]]
+id = 1
+type = "story"
+title = "Production observability: structured JSON-lines logs and read-only loopback /metrics"
+description = "JSON-lines structured logs and a read-only loopback /metrics endpoint behind the unchanged RelayObserver contract."
+verify = "Startup/bind/error events are structured; /metrics is loopback-only with bounded cardinality."
+covers = [18, 19]
+after = []
+hitl = false
+risk = "low"
+v6_key = "4-1-structured-logs-and-loopback-metrics"
+
+[[entry]]
+id = 2
+type = "story"
+title = "AD-22 graceful shutdown pt. 1: deny-in-flight on a live loop + the 5-step skeleton"
+description = "The phase-ordered shutdown skeleton denies in-flight binds on a live loop."
+verify = "New binds are denied and latches released during shutdown (AC5)."
+covers = []
+after = []
+hitl = false
+risk = "low"
+v6_key = "4-2-graceful-shutdown-deny-on-live-loop"
+
+[[entry]]
+id = 3
+type = "story"
+title = "AD-22 graceful shutdown pt. 2: the connection drain body"
+description = "The drain body completes AD-22: egress\u2192ingress force-close ordering mid-write."
+verify = "Drain direction and force-close ordering per OBS-020/RELAY-022 (AC2)."
+covers = []
+after = []
+hitl = false
+risk = "low"
+v6_key = "4-3-graceful-shutdown-drain"
+
+[[entry]]
+id = 4
+type = "story"
+title = "Relay-timeout round: adjudication deadline, bounded egress dial, bare-close ingress bind_resp, idle-cap reclaim"
+description = "Adjudication deadline armed, egress dial bounded, ingress bind_resp bare-closed, idle cap slots reclaimed."
+verify = "Timeouts arm per the AC8-ratified policy without amending it."
+covers = []
+after = []
+hitl = false
+risk = "low"
+v6_key = "4-4-relay-timeout-round"
+

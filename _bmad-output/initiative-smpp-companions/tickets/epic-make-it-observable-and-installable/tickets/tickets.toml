@@ -1,0 +1,37 @@
+# One [[entry]] per v6 story, in v6 order. Migrated from build records + sprint-status.yaml 2026-12-06.
+[[entry]]
+id = 1
+type = "story"
+title = "Observability/measurability audit + gap close"
+description = "The observability surface is audited against operator needs and measurable gaps are closed (latency histograms under AD-19 rules)."
+verify = "The audit's ternary disposition per AC2 \u2014 closed-here / ledgered / closed-no-change."
+covers = [18, 19]
+after = []
+hitl = false
+risk = "low"
+v6_key = "8-1-observability-audit-and-gap-close"
+
+[[entry]]
+id = 2
+type = "story"
+title = "Sandbox Prometheus"
+description = "A Prometheus compose service scrapes the packaged proxy's loopback-only /metrics via a sandbox-only, AD-19-preserving pattern."
+verify = "The sandbox README \u00a75 scrape path works; the product's binding and posture are untouched."
+covers = []
+after = []
+hitl = false
+risk = "low"
+v6_key = "8-2-sandbox-prometheus"
+
+[[entry]]
+id = 3
+type = "story"
+title = "GitHub CI and Docker Hub publish"
+description = "A GitHub Actions workflow (build + test gate + push) publishes the distroless image automatically."
+verify = "CI is green and the image is pullable from Docker Hub; docker compose up works from a pull."
+covers = []
+after = []
+hitl = false
+risk = "low"
+v6_key = "8-3-github-ci-and-docker-hub-publish"
+

@@ -1,0 +1,37 @@
+# One [[entry]] per v6 story, in v6 order. Migrated from build records + sprint-status.yaml 2026-12-06.
+[[entry]]
+id = 2
+type = "story"
+title = "OIDC ROPC bind adjudicator \u2014 production adapter behind the AD-12 port"
+description = "The production OIDC ROPC adapter lands behind the ratified port: fail-closed verdict mapping, wire-never-re-author, zero persisted credentials."
+verify = "AD-11 verdict mapping incl. wire-never-re-author (AC2/AC8); AD-28(4) concurrency (AC5)."
+covers = [5, 9, 10]
+after = []
+hitl = false
+risk = "low"
+v6_key = "3-2-oidc-ropc-bind-adjudicator"
+
+[[entry]]
+id = 3
+type = "story"
+title = "TLS modes A/B/C on the internet leg + forward-role landing"
+description = "Per-leg TLS by mode (A one-way, B plaintext loud-warning, C mTLS per-instance certs) on the internet leg; the forward role lands."
+verify = "Loopback E2E covers all three modes incl. the unanchored-cert arm (AC4)."
+covers = [6, 8, 11, 13]
+after = []
+hitl = false
+risk = "low"
+v6_key = "3-3-tls-modes-and-forward-acceptor"
+
+[[entry]]
+id = 4
+type = "story"
+title = "OIDC token-path simplification + relay refactoring round"
+description = "The token path is simplified and the relay vocabulary unified (splice \u2192 relay) with behavior unchanged."
+verify = "Verdict mapping and relay behavior unchanged under the conformance suites (AC2)."
+covers = [1]
+after = []
+hitl = false
+risk = "low"
+v6_key = "3-4-relay-refactoring-round"
+
