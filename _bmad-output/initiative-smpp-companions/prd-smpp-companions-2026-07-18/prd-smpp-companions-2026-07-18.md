@@ -8,6 +8,7 @@ inputs:
   - _bmad-output/brainstorming/brainstorm-smpp-security-proxy-2026-07-18/brainstorm-intent.md
   - _bmad-output/planning-artifacts/briefs/brief-smpp-companions-2026-07-18/brief.md
   - _bmad-output/planning-artifacts/briefs/brief-smpp-companions-2026-07-18/addendum.md
+type: prd
 ---
 
 # SMPP 3.4 Security Proxy — Companions v1

@@ -31,6 +31,8 @@ sources:
   - _bmad-output/brainstorming/brainstorm-smpp-security-proxy-2026-07-18/brainstorm-intent.md
 companions:
   - walkthrough.md
+title: 'Companions v1 — SMPP 3.4 Security-Transit Proxy'
+created: 2026-07-19
 ---
 
 # Architecture Spine — Companions v1 (SMPP 3.4 Security-Transit Proxy)
