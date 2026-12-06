@@ -3,7 +3,7 @@ title: 'Story 9.1 — OWASP compliance round'
 type: chore
 ticket: 1
 created: '2026-12-06'
-status: built
+status: done
 baseline_revision: '14a8456691010e1d131e845ad524cc20fe2adc2d'
 route: oneshot
 route_source: auto
