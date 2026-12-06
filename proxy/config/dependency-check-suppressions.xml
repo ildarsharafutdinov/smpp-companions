@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suppressions xmlns="https://jeremylong.github.io/DependencyCheck/dependency-suppression.1.3.xsd">
+    <suppress>
+        <notes><![CDATA[
+        2026-12-06: io.github.eisop:dataflow-errorprone 3.41.0-eisop1 shades guava 30.1.1-jre,
+        which carries CVE-2023-2976 (temp-directory permissions, 7.1). Per the dependency-check
+        report the jar appears only on proxy:annotationProcessor and proxy:jmhAnnotationProcessor:
+        it is never on the runtime classpath, never enters the shipped JAR, and never enters the
+        Docker image. Build-time-only exposure on maintainers' machines — not an operator-facing
+        risk. Revisit if the checker jar ever moves onto a shipped configuration. The filePath
+        regex is unanchored ON PURPOSE: the shaded guava is reported as a virtual entry whose
+        path is the pom.xml INSIDE the jar (.../dataflow-errorprone-...jar/META-INF/maven/...),
+        so a jar-suffixed pattern never matches it.
+        ]]></notes>
+        <filePath regex="true">.*dataflow-errorprone.*</filePath>
+        <cve>CVE-2023-2976</cve>
+    </suppress>
+</suppressions>

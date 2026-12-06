@@ -15,9 +15,10 @@ lombok {
 }
 
 dependencies {
-    // netty-bom 4.2.16.Final pins every io.netty artifact. Only buffer + codec are needed today;
-    // their netty-common / netty-transport transitives remain inside the {io.netty} allowlist.
-    implementation(platform("io.netty:netty-bom:4.2.16.Final"))
+    // netty-bom 4.2.21.Final (synced with proxy/build.gradle.kts) pins every io.netty artifact.
+    // Only buffer + codec are needed today; their netty-common / netty-transport transitives
+    // remain inside the {io.netty} allowlist.
+    implementation(platform("io.netty:netty-bom:4.2.21.Final"))
     implementation("io.netty:netty-buffer")
     implementation("io.netty:netty-codec")
     // AD-35 nullness annotations — compileOnly so codec RUNTIME stays {io.netty}+JDK (AD-7/AD-27).

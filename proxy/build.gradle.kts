@@ -11,23 +11,25 @@ plugins {
     id("smpp.null-safety")
     id("smpp.dependency-floors")
     id("smpp.runtime-purity")
-    id("org.springframework.boot") version "4.1.0"
+    id("org.springframework.boot") version "4.1.3"
     id("io.spring.dependency-management") version "1.1.7"
     id("org.owasp.dependencycheck") // SEC-091 CI lane — configured below, NOT wired into `check`
     id("me.champeau.jmh") version "0.7.3" // PERF-001..006 (AC8): JMH codec microbenchmarks (`src/jmh`); nightly-tier
     id("io.freefair.lombok") version "9.5.0"
 }
 
-// Spring Boot 4.1.0 manages Netty to 4.2.15.Final; the story pins 4.2.16.Final, so override the
-// managed version (io.spring.dependency-management honors the standard `netty.version` property).
-extra["netty.version"] = "4.2.16.Final"
+// Spring Boot 4.1.0 manages Netty to 4.2.15.Final; this pin moves us to 4.2.21.Final (the latest
+// 4.2.x on Central; CVE-2026-75595 in 4.2.16 — mTLS/SNI auth bypass in netty-handler — is fixed
+// 4.2.17+), so override the managed version (io.spring.dependency-management honors the standard
+// `netty.version` property).
+extra["netty.version"] = "4.2.21.Final"
 
 dependencies {
     // NON-web starter -> plain AnnotationConfigApplicationContext, no embedded server.
     implementation("org.springframework.boot:spring-boot-starter")
     implementation("org.springframework.boot:spring-boot-starter-validation")
     implementation("org.jspecify:jspecify:1.0.0") // AD-35 nullness annotations (on the classpath Spring 7 already uses)
-    implementation(platform("io.netty:netty-bom:4.2.16.Final"))
+    implementation(platform("io.netty:netty-bom:4.2.21.Final"))
     implementation("io.netty:netty-transport")              // NIO/Epoll transport (relay-ready, Epic 2)
     implementation("io.netty:netty-handler")                // SSLHandler / SSLEngine wiring (Epic 3)
     implementation("io.netty:netty-codec-http")             // /metrics endpoint HttpServerCodec (Epic 4); version via netty-bom
@@ -53,6 +55,15 @@ dependencies {
     // gates) are unaffected.
     testImplementation("org.jsmpp:jsmpp:3.0.2")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+    constraints {
+        // logstash-logback-encoder's 2.x jackson transitive is NOT covered by Boot's 3.x jackson
+        // BOM. Floor it above the CVE fix line: 2.21.4 carries an above-gate CVE fixed in 2.21.5,
+        // and 2.22.0 is itself listed as affected by the same advisory. The platform's own
+        // alignment resolves 2.21.8; this constraint guards the line if the transitive drifts.
+        implementation("com.fasterxml.jackson.core:jackson-databind:2.21.8") {
+            because("above-gate CVE in the transitive 2.21.4; stay above the 2.21.5 fix line")
+        }
+    }
     // T7-c (AC8): let the proxy ArchUnit jmh-isolation test analyze the compiled JMH benchmark classes.
     // Pulls ONLY the jmh source-set output (compiled by `compileJmhJava` — plain javac, no JMH bytecode-
     // generator ASM) so a JMH breakage still cannot fail the PR build (nightly-tier); the explicit
@@ -203,4 +214,9 @@ dependencyCheck {
     failOnError = true
     formats = listOf("HTML", "JSON", "SARIF", "JUNIT")
     nvd.apiKey = (System.getenv("NVD_API_KEY") ?: "").ifEmpty { null }
+    // Dated-justification suppressions live here; every entry must name the accepted risk and
+    // why it does not reach operators. The path is made ABSOLUTE against this project dir:
+    // the extension resolves a bare relative path against the invocation's working directory
+    // (repo root in CI), which would silently look in the wrong place and kill analyzer init.
+    suppressionFile = file("config/dependency-check-suppressions.xml").absolutePath
 }
