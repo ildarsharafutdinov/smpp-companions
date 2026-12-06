@@ -3,7 +3,7 @@ id: 3
 type: epic
 title: "Secure the transit \u2014 TLS modes A/B/C and OIDC ROPC password-grant adjudication"
 parent: initiative-smpp-companions
-covers: [5, 6, 7, 8, 9, 10, 11, 12, 13]
+covers: ["R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12", "R13"]
 sources: []
 companions: []
 after: [epic-transit-smpp-end-to-end]

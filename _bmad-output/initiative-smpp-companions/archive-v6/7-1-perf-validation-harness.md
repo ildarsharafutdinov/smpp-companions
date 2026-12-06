@@ -7,8 +7,8 @@ route: 'dispatch'
 baseline_commit: 2f2b0e81444fdb8256fcf0a208d058385ea9074d
 review_loop_iteration: 0
 context:
-  - {project-root}/_bmad-output/implementation-artifacts/epic-7-context.md
-  - {project-root}/_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md
+  - "{project-root}/_bmad-output/implementation-artifacts/epic-7-context.md"
+  - "{project-root}/_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md"
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">

@@ -3,7 +3,7 @@ id: 2
 type: epic
 title: "Transit SMPP end-to-end \u2014 stateless relay with the A-1 session-affinity smoke test"
 parent: initiative-smpp-companions
-covers: [1, 2, 3]
+covers: ["R1", "R2", "R3"]
 sources: []
 companions: []
 after: [epic-foundation]

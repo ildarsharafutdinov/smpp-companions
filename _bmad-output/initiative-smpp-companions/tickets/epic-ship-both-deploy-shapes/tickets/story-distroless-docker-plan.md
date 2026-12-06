@@ -8,8 +8,8 @@ route: 'dispatch'
 baseline_revision: 6ebab69a284f385c1ae6e28f5daf3d2c4382bb79
 review_loop_iteration: 0
 context:
-  - {project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-5-context.md
-  - {project-root}/_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md
+  - "{project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-5-context.md"
+  - "{project-root}/_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md"
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">

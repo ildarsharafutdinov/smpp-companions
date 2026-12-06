@@ -3,7 +3,7 @@ id: 4
 type: epic
 title: "Operate the proxy in production \u2014 structured logs and read-only loopback /metrics"
 parent: initiative-smpp-companions
-covers: [18, 19]
+covers: ["R18", "R19"]
 sources: []
 companions: []
 after: [epic-transit-smpp-end-to-end, epic-secure-the-transit]

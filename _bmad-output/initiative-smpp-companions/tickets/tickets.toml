@@ -3,35 +3,35 @@
 id = 1
 slug = "epic-foundation"
 title = "Foundation \u2014 build substrate, pure SMPP 3.4 codec, and fail-fast configuration"
-covers = [4, 15, 16]
+covers = ["R4", "R15", "R16"]
 after = []
 
 [[epic]]
 id = 2
 slug = "epic-transit-smpp-end-to-end"
 title = "Transit SMPP end-to-end \u2014 stateless relay with the A-1 session-affinity smoke test"
-covers = [1, 2, 3]
+covers = ["R1", "R2", "R3"]
 after = [{ epic = 1, needs = "build substrate, pure codec, fail-fast config" }]
 
 [[epic]]
 id = 3
 slug = "epic-secure-the-transit"
 title = "Secure the transit \u2014 TLS modes A/B/C and OIDC ROPC password-grant adjudication"
-covers = [5, 6, 7, 8, 9, 10, 11, 12, 13]
+covers = ["R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12", "R13"]
 after = [{ epic = 2, needs = "stateless relay + ratified BindCredentialVerifier port" }]
 
 [[epic]]
 id = 4
 slug = "epic-operate-the-proxy-in-production"
 title = "Operate the proxy in production \u2014 structured logs and read-only loopback /metrics"
-covers = [18, 19]
+covers = ["R18", "R19"]
 after = [{ epic = 2, needs = "relay conformance" }, { epic = 3, needs = "TLS + adjudication" }]
 
 [[epic]]
 id = 5
 slug = "epic-ship-both-deploy-shapes"
 title = "Ship both deploy shapes \u2014 runnable JAR and distroless Docker"
-covers = [14, 17]
+covers = ["R14", "R17"]
 after = [{ epic = 4, needs = "production operability" }]
 
 [[epic]]

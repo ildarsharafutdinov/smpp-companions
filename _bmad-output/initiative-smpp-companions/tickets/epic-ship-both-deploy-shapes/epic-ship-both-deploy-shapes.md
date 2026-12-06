@@ -3,7 +3,7 @@ id: 5
 type: epic
 title: "Ship both deploy shapes \u2014 runnable JAR and distroless Docker"
 parent: initiative-smpp-companions
-covers: [14, 17]
+covers: ["R14", "R17"]
 sources: []
 companions: []
 after: [epic-operate-the-proxy-in-production]

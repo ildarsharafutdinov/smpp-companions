@@ -1,7 +1,7 @@
 ---
 type: migration
 title: "v6 → v7 — smpp-companions planning and implementation artifacts into the initiative layout"
-status: draft
+status: done
 created: 2026-12-06
 ---
 
@@ -53,7 +53,7 @@ _bmad-output/
 
 ## Initiative envelope and epic covers
 
-Requirements `R1`–`R19`, one per FR in inventory order, each line `R<n> (FR-<code>): <epics.md inventory line>`. Epic `covers` from the coverage map: E1 {R4, R16, R17} (FR-TRANSIT-4, FR-DEPLOY-2, FR-DEPLOY-3), E2 {R1–R3}, E3 {R5–R12}, E4 {R18, R19}, E5 {R13, R15}, E6/E7/E9 {} (NFR/process-driven — noted in their envelopes). `after` chain from the stated dependency graph: E2←E1, E3←E2, E4←E3, E5←E4, E6←E5, E7←E5, E8←E5+E6, E9←E8; execution-priority note (E6→E8→E9→E7) recorded in the initiative Notes.
+Requirements `R1`–`R19`, one per FR in inventory order, each line `R<n> (FR-<code>): <epics.md inventory line>`. Epic `covers` from the coverage map: E1 {R4, R15, R16} (FR-TRANSIT-4, FR-DEPLOY-2, FR-DEPLOY-3), E2 {R1–R3}, E3 {R5–R12}, E4 {R18, R19}, E5 {R13, R15}, E6/E7/E9 {} (NFR/process-driven — noted in their envelopes). `after` chain from the stated dependency graph: E2←E1, E3←E2, E4←E3, E5←E4, E6←E5, E7←E5, E8←E5+E6, E9←E8; execution-priority note (E6→E8→E9→E7) recorded in the initiative Notes.
 
 ## Story mapping (all 22)
 
@@ -102,17 +102,27 @@ Each entry: `v6_key = "<N>-<M>-<slug>"`, `after = []` (no story-level dependenci
 
 | # | Item | Result |
 |---|---|---|
-| 1 | Every source file under initiative/backlog/archive or listed as left in place | pending |
-| 2 | Document folders kept v6 names + all files; main file named after folder; `initiative-*/`, `backlog/`, `archive/` exist | pending |
+| 1 | Every source file under initiative/backlog/archive or listed as left in place | pass |
+| 2 | Document folders kept v6 names + all files; main file named after folder; `initiative-*/`, `backlog/`, `archive/` exist | pass |
 | 3 | Dated versions all present under own names | pending (single versions only) |
-| 4 | `tickets.py status` exits 0; story counts match archived tracking sources | pending |
-| 5 | One entry per story, one plan per build record (or folded), no epic story files | pending |
-| 6 | Every plan has build type + mapped status; done stays done; baselines kept or disclosed | pending |
-| 7 | covers ids resolve to Requirements lines; coverage-map FRs have entries | pending |
-| 8 | No pre-release spec folders remain (none existed) | pending |
-| 9 | Live paths resolve from their new folders | pending |
-| 10 | `active_initiative` set; `core.output_folder` resolves to the store | pending |
+| 4 | `tickets.py status` exits 0; story counts match archived tracking sources | pass |
+| 5 | One entry per story, one plan per build record (or folded), no epic story files | pass |
+| 6 | Every plan has build type + mapped status; done stays done; baselines kept or disclosed | pass |
+| 7 | covers ids resolve to Requirements lines; coverage-map FRs have entries | pass |
+| 8 | No pre-release spec folders remain (none existed) | pass |
+| 9 | Live paths resolve from their new folders | pass |
+| 10 | `active_initiative` set; `core.output_folder` resolves to the store | pass |
 | 11 | Module config keys naming moved folders updated | pending (none apply) |
-| 12 | Store under git as answered; no double tracking | pending |
-| 13 | Backup complete; no commit includes it | pending |
-| 14 | Plan records every answer and each item's result | pending |
+| 12 | Store under git as answered; no double tracking | pass |
+| 13 | Backup complete; no commit includes it | pass |
+| 14 | Plan records every answer and each item's result | pass |
+
+## Execution record (2026-12-06)
+
+- Covers completed from story content where the record cited no FR id: 1-2 [R4], 1-3 [R15,R16], 2-2 [R7], 3-3 [R6,R8,R11,R13], 4-1 [R18]; 3-4's grep-derived FR-TRANSIT-1 mention dropped (cross-epic; E3 does not own it). All 19 initiative requirements covered by at least one entry.
+- Entry covers remapped to epic-local R ids (tickets.py resolves covers against the parent container's declared ids); epic covers cite initiative R ids as strings.
+- Frontmatter values containing {project-root} quoted for v7's strict YAML parsing (10 files).
+- Commit sequence: 36d487f (pre-migration state) → d6d95af (step 7) → d30cdec (step 8) → 0b888f3 (step 11) → e4994f6 (step 13) → 19eb396 (step 14) → this commit (steps 15-16).
+- Outside-store references for the owner to update (never edited here): sandbox/README.md, sandbox/README.ru.md, .claude/settings.local.json (an allowed-command string, harmless).
+- tickets.py status: exit 0; counts 22/21 done/1 planned; epic chain resolves (gated_by/blocks, no undeclared after, no order conflicts); unadopted run archive-v6/7-1-perf-validation-harness.md (the folded story, expected); ready entry 7.1.
+- All 21 plans carry ticket/status/type/baseline_revision; no missing baselines.

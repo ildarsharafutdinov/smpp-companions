@@ -8,8 +8,8 @@ route: 'dispatch'
 baseline_revision: '597702dc0d6ba0802a39b20946652f7a2b9b9384'
 review_loop_iteration: 1
 context:
-  - {project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-8-context.md
-  - {project-root}/_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md
+  - "{project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-8-context.md"
+  - "{project-root}/_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md"
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">

@@ -4,10 +4,10 @@ type: initiative
 title: "SMPP 3.4 Security Proxy — Companions v1"
 covers: []
 sources:
-  - {project-root}/_bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md
+  - "{project-root}/_bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md"
 companions:
-  - {project-root}/_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md
-  - {project-root}/_bmad-output/initiative-smpp-companions/brief-smpp-companions-2026-07-18/brief-smpp-companions-2026-07-18.md
+  - "{project-root}/_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md"
+  - "{project-root}/_bmad-output/initiative-smpp-companions/brief-smpp-companions-2026-07-18/brief-smpp-companions-2026-07-18.md"
 after: []
 risk: low
 ---

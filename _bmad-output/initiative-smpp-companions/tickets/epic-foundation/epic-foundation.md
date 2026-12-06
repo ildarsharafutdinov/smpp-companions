@@ -3,7 +3,7 @@ id: 1
 type: epic
 title: "Foundation \u2014 build substrate, pure SMPP 3.4 codec, and fail-fast configuration"
 parent: initiative-smpp-companions
-covers: [4, 15, 16]
+covers: ["R4", "R15", "R16"]
 sources: []
 companions: []
 after: []
