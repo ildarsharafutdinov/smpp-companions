@@ -578,7 +578,7 @@ can *express* every path before `relay/` commits against it.
 - `proxy/src/test/java/smpp/companion/proxy/security/RopcSliceUnitTest.java` — MODIFIED (Task 4): +8 forged-JWT JWKS-claim deny tests (unverifiable signature / issuer / audience / missing-exp / expired / nbf-future / no-kid-header / malformed) biting the `verifyWithJwks` guards (AC2 path4 / AC9).
 - `proxy/src/test/java/smpp/companion/proxy/security/RopcSliceFailClosedTest.java` — NEW (Task 4): 7 always-on tests via an in-process `HttpServer` stand-in IdP (4xx/5xx `mapNon200`, introspection `active:false`/non-200, password zeroize-on-completion, saturation fail-closed + saturation-path zeroize, `maxInflight<1` admission fail-fast) (AC2/AC5/AC6/AC9).
 - `proxy/src/test/java/smpp/companion/proxy/security/NoRolledCryptoArchitectureTest.java` — MODIFIED (Task 5): 4 ArchUnit rules — forbid `javax.crypto`/`MessageDigest`/`sun.security` + third-party HTTP/JWT stacks; positive `RopcSlice`→`java.net.http`+Nimbus (AC7).
-- `_bmad-output/planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/ARCHITECTURE-SPINE.md` — MODIFIED (Task 6): AD-12 **Ratification (AC8)** bullet + Accepted-Risk Register ROPC scope-residue update (all four paths validated; immutable henceforth).
+- `_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md` — MODIFIED (Task 6): AD-12 **Ratification (AC8)** bullet + Accepted-Risk Register ROPC scope-residue update (all four paths validated; immutable henceforth).
 
 ## Change Log
 

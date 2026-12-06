@@ -8,8 +8,8 @@ route: 'dispatch'
 baseline_revision: '86f02cf5a79d7b833dc104b1e3f2ee3ef02ac701'
 review_loop_iteration: 0
 context:
-  - {project-root}/_bmad-output/implementation-artifacts/epic-8-context.md
-  - {project-root}/_bmad-output/planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/ARCHITECTURE-SPINE.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-8-context.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">
@@ -56,18 +56,18 @@ context:
 - Latency hook points: `RequestContext(SystemId, ChannelId, Instant deadline)`; `BindInterceptor`'s `ChannelTimer` arm at `adjudicate` / cancel at `onVerdict`; `RopcBindCredentialVerifier` settle (untimed today; zero `System.nanoTime` in main sources).
 - Tests `proxy/src/test/.../observability/`: `MetricsEndpointTest` (source-pins loopback literal + no host key), `MeteredRelayObserverTest` (cardinality attack; 38-meter pin — UPDATE on new meters), `RelayObserverShapeTest` (4-method pin), `ObservabilityLayerRulesTest` (Netty ban), `ThrowingObserverHardeningTest`. Config: `companion.metrics.port` only — no new keys expected.
 - Planning: spine Deferred ~line 409 (the item retired here); `addendum.md` A2 ("Optional histograms: per-PDU relay latency, bind latency … Bucket choices and scrape-impl → here, not the PRD"); PRD FR-OBS-1/2, OBS-1/2, PERF-3 (p99 ~250 ms warm / ≤2 s cold / 2–5 s DENY clamp; `adjudication-deadline` default 4 s); `docs/runbooks.md` "The `/metrics` reference" (~line 184; no RU mirror).
-- Report precedent: dated file at implementation-artifacts root (cf. `epic-1-retro-2026-08-08.md`).
+- Report precedent: dated file precedent (cf. `epic-foundation-retrospective.md` in epic 1's folder).
 
 ## Tasks & Acceptance
 
 **Execution:**
-- [x] `_bmad-output/implementation-artifacts/observability-audit-2026-09-19.md` -- dated audit report with cited evidence: (a) metrics vs addendum A2 + FR-OBS-2, (b) log events vs FR-OBS-1/A2, (c) handler exacts vs AD-19, (d) gap table — closed-here | ledgered, every row cited. -- The audit gates the close list.
+- [x] `_bmad-output/initiative-smpp-companions/observability-audit-2026-09-19.md` -- dated audit report with cited evidence: (a) metrics vs addendum A2 + FR-OBS-2, (b) log events vs FR-OBS-1/A2, (c) handler exacts vs AD-19, (d) gap table — closed-here | ledgered, every row cited. -- The audit gates the close list.
 - [x] `proxy/.../observability/` + the timing hook points (`BindInterceptor`/verifier settle for bind; the relay ingress/egress seam for PDU transit) -- implement BOTH ratified histograms: bind adjudication latency (unlabeled, PERF-3-anchored buckets) + per-PDU relay transit (`{direction}`, sub-ms→s buckets); pre-registered at construction, throw-isolated recording; the `RelayObserver` seam change lands with its shape-test update in-step. -- Closes the spine-Deferred measurable gap.
 - [x] `proxy/src/test/.../observability/` -- update the meter-count pin + shape-test pin; new tests: bind records once per completed adjudication (Allow AND each reachable Deny class), PDU records once per relayed PDU per direction, buckets bounded, cardinality attack still zero-series, recorder throw-isolation; cover the I/O matrix rows. -- Mutation-resistant pinning per house rules.
 - [x] `docs/runbooks.md` -- `/metrics` reference rows for the new histogram series (name, type, labels, bucket anchors, recording semantics). -- Operator docs must match the exposition.
 - [x] `.../prds/prd-smpp-companions-2026-07-18/addendum.md` -- A2: dated note recording the landed bucket choices. -- A2's own pointer requires it.
 - [x] spine `ARCHITECTURE-SPINE.md` + `.memlog.md` -- retire the Deferred item with a dated amendment. -- Spine stays true; contract-amendment discipline.
-- [x] `_bmad-output/implementation-artifacts/deferred-work.md` -- append one entry per audit gap NOT closed here. -- "Closed or explicitly ledgered" is the epic's bar.
+- [x] `_bmad-output/initiative-smpp-companions/deferred-work.md` -- append one entry per audit gap NOT closed here. -- "Closed or explicitly ledgered" is the epic's bar.
 
 **Acceptance Criteria:**
 - Given a running reverse-cell proxy with adjudicated binds (≥1 Allow, ≥1 Deny) and relayed PDUs, when scraping `/metrics`, then BOTH histograms' `_bucket`/`_sum`/`_count` series appear — bind unlabeled, PDU transit `{direction}` only, documented bounded buckets, no other new series.

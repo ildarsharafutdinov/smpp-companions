@@ -6,8 +6,8 @@
 **Author:** Murat (Master Test Architect)
 **Status:** ✅ Accepted — Architecture Review Passed 2026-07-23 (Q1–Q7 resolved → AD-32/33/34 + AD-27/3/25/19/30/24 amendments; see `ARCHITECTURE-SPINE.md`)
 **Project:** smpp-companions — SMPP 3.4 security-transit proxy (solo OSS, Apache-2.0)
-**PRD Reference:** `_bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/prd.md`
-**ADR / Architecture Reference:** `_bmad-output/planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/ARCHITECTURE-SPINE.md` (AD-1..AD-34) + `_bmad-output/planning-artifacts/epics.md`
+**PRD Reference:** `_bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md`
+**ADR / Architecture Reference:** `_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md` (AD-1..AD-34) + `_bmad-output/initiative-smpp-companions/archive-v6/epics.md`
 
 ---
 

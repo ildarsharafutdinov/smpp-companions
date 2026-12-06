@@ -5,7 +5,7 @@ status: final
 created: 2026-07-18
 updated: 2026-07-20
 inputs:
-  - _bmad-output/brainstorming/brainstorm-smpp-security-proxy-2026-07-18/brainstorm-intent.md
+  - _bmad-output/initiative-smpp-companions/brainstorm-smpp-security-proxy-2026-07-18/brainstorm-intent.md
 type: brief
 ---
 

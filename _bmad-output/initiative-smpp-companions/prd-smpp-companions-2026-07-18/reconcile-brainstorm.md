@@ -1,6 +1,6 @@
 # Reconcile: brainstorm-intent → PRD + addendum
 
-**Source of truth (intent):** `_bmad-output/brainstorming/brainstorm-smpp-security-proxy-2026-07-18/brainstorm-intent.md`
+**Source of truth (intent):** `_bmad-output/initiative-smpp-companions/brainstorm-smpp-security-proxy-2026-07-18/brainstorm-intent.md`
 **Target:** `prd.md` + `addendum.md` (Companions v1, 2026-07-19)
 **Role:** brainstorm reconciliation — surface product-relevant intent the FR/NFR structure silently dropped; flag intentional divergences so they are not mistaken for gaps.
 **Calibration:** hobby/portfolio OSS, lean not investor-grade. Findings are weighted toward *design rationale* and *qualitative threat color* the source owned explicitly.

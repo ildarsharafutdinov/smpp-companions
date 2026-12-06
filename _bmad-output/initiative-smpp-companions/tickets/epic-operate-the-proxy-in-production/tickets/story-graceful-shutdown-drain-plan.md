@@ -7,7 +7,7 @@ status: done
 review_loop_iteration: 0
 baseline_revision: e614291ae4e4890f92127fcd268602dae1634754
 context:
-  - /home/ildar/Documents/smpp-bmad/_bmad-output/implementation-artifacts/epic-4-context.md
+  - /home/ildar/Documents/smpp-bmad/_bmad-output/initiative-smpp-companions/archive-v6/epic-4-context.md
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">

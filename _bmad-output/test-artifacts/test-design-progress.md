@@ -6,10 +6,10 @@ lastStep: 'step-05-generate-output'
 nextStep: ''
 lastSaved: '2026-07-22'
 inputDocuments:
-  - _bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/prd.md
-  - _bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/.perf-anchors.json
-  - _bmad-output/planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/ARCHITECTURE-SPINE.md
-  - _bmad-output/planning-artifacts/epics.md
+  - _bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md
+  - _bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/.perf-anchors.json
+  - _bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md
+  - _bmad-output/initiative-smpp-companions/archive-v6/epics.md
   - knowledge/risk-governance.md
   - knowledge/probability-impact.md
   - knowledge/nfr-criteria.md
@@ -40,9 +40,9 @@ Both detection methods converge on **System-Level Mode**:
 
 | Required input | Status | Source |
 |---|---|---|
-| PRD (functional + non-functional) | ✅ | `planning-artifacts/prds/prd-smpp-companions-2026-07-18/prd.md` |
-| ADR / architecture decision records | ✅ | AD-1..AD-31 in `planning-artifacts/epics.md` |
-| Architecture / tech-spec document | ✅ | `planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/ARCHITECTURE-SPINE.md` |
+| PRD (functional + non-functional) | ✅ | `initiative-smpp-companions/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md` |
+| ADR / architecture decision records | ✅ | AD-1..AD-31 in `initiative-smpp-companions/archive-v6/epics.md` |
+| Architecture / tech-spec document | ✅ | `initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md` |
 
 No halt conditions. Proceeding to context load.
 

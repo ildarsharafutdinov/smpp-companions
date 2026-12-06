@@ -519,7 +519,7 @@ glm-5.2[1m] (dev-story), with a 4-lens adversarial self-review workflow (bite / 
 - `proxy/src/test/java/smpp/companion/proxy/config/CompanionRoleFailFastTest.java` — lockstep record-shape + SEC-061 + cipher intersection.
 - `proxy/src/test/java/smpp/companion/proxy/config/CompanionTlsBindingTest.java` — lockstep full-config boot + SEC-061 + AD-34 cipher intersection.
 - `codec/src/test/java/smpp/companion/codec/command/MaxCommandLengthContractTest.java` — RELAY-026 promotion (javadoc/display-name; pin kept; codec SOURCE untouched).
-- `_bmad-output/implementation-artifacts/deferred-work.md` — cleared AD-30/RELAY-026/tls-null-guard/0x0F-literal; logged D1 (Epic 2) + D2 (Epic 3) deferrals.
+- `_bmad-output/initiative-smpp-companions/deferred-work.md` — cleared AD-30/RELAY-026/tls-null-guard/0x0F-literal; logged D1 (Epic 2) + D2 (Epic 3) deferrals.
 - `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md` — CODEC-026/029 `0x0F→0x09` literal.
 
 ### Change Log

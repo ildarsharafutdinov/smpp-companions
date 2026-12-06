@@ -8,8 +8,8 @@ route: 'dispatch'
 baseline_revision: '597702dc0d6ba0802a39b20946652f7a2b9b9384'
 review_loop_iteration: 1
 context:
-  - {project-root}/_bmad-output/implementation-artifacts/epic-8-context.md
-  - {project-root}/_bmad-output/planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/ARCHITECTURE-SPINE.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-8-context.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">
@@ -57,8 +57,8 @@ context:
 - `sandbox/runbooks/{reverse-mode-b,forward-reverse-mode-a,forward-reverse-mode-c}.md` + `.ru.md` twins -- the docker-shape usage surface; `reverse-mode-b.md:82-99` the `--network host` run, :150-156 "Why `--network host`", :128 the hand-curl scrape; the a/c runbooks run the second instance on 9091.
 - `proxy/.../observability/MetricsEndpointLifecycle.java` -- DO NOT CHANGE: literal `LOOPBACK_BIND_HOST` :77, `companion.metrics.port`, absent node = endpoint down, occupied port = AD-17 fail-fast.
 - `.../prds/prd-smpp-companions-2026-07-18/addendum.md` -- A7 :75 fixture-scope ruling; A8 :79-86 the scrape-arithmetic baseline (121 forward / 120 reverse / N-id formula) this story's live check consumes.
-- `_bmad-output/planning-artifacts/epics.md` :427-437 -- Epic 8 charter: the netns-join recommendation, packages owned, no new FRs.
-- `_bmad-output/implementation-artifacts/deferred-work.md` -- :878-883 open sandbox supply-chain + secrets-guard entries (adjacent, stay ledgered per Never); :887-895 8.1 gaps G3/G6/G7 (owned elsewhere).
+- `_bmad-output/initiative-smpp-companions/archive-v6/epics.md` :427-437 -- Epic 8 charter: the netns-join recommendation, packages owned, no new FRs.
+- `_bmad-output/initiative-smpp-companions/deferred-work.md` -- :878-883 open sandbox supply-chain + secrets-guard entries (adjacent, stay ledgered per Never); :887-895 8.1 gaps G3/G6/G7 (owned elsewhere).
 - `docs/runbooks.md` :187-272 -- product `/metrics` reference; Story 8.3 territory, untouched here.
 
 ## Tasks & Acceptance

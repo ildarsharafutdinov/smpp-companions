@@ -5,10 +5,10 @@ status: review
 created: 2026-07-19
 role: brief-reconciler
 sources:
-  brief: _bmad-output/planning-artifacts/briefs/brief-smpp-companions-2026-07-18/brief.md
-  brief_addendum: _bmad-output/planning-artifacts/briefs/brief-smpp-companions-2026-07-18/addendum.md
-  prd: _bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/prd.md
-  prd_addendum: _bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/addendum.md
+  brief: _bmad-output/initiative-smpp-companions/brief-smpp-companions-2026-07-18/brief-smpp-companions-2026-07-18.md
+  brief_addendum: _bmad-output/initiative-smpp-companions/brief-smpp-companions-2026-07-18/addendum.md
+  prd: _bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md
+  prd_addendum: _bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/addendum.md
 ---
 
 # Reconcile: Brief → PRD + Addendum

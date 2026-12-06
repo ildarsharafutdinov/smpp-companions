@@ -503,9 +503,9 @@ Population rule (the frozen I/O row): every guard whose neuter site this story R
 - `proxy/src/test/java/smpp/companion/proxy/security/RopcBindCredentialVerifierLiveTest.java` — path 1 re-pointed, `awaitCachePopulated` deleted
 - `proxy/src/test/java/smpp/companion/proxy/config/CompanionConfigMatrixTest.java` — ttl rows retired, stale-key refusal row added, javadoc dated note
 - `proxy/src/test/java/smpp/companion/proxy/config/TestCompanionConfigs.java`, `CompanionRoleFailFastTest.java`, `security/AdjudicationLifecycleTest.java`, `security/IdpSslContextFactoryTest.java`, `security/OidcStartupDiscoveryTest.java`, `relay/netty/DirectMemoryBudgetStartupCheckTest.java`, `relay/netty/RelayServerLifecycleTest.java`, `testsupport/OidcDiscoveryStandIn.java`, `testsupport/RelayTestFixtures.java` — 6-arg `Oidc` ctor sweep, knob args dropped, discovery docs stop serving `jwks_uri` (omission-accepted pins at the assertion sites)
-- `_bmad-output/planning-artifacts/architecture/…/ARCHITECTURE-SPINE.md` — 18 dated amendment sites (AD-4/5/8/10/11/12×2/22/28/33/36 + register ×2 + conventions + module/package maps + deployment graph + deferred row)
-- `_bmad-output/planning-artifacts/architecture/…/.memlog.md` — one T1+T2 `(amendment)` entry (append-only)
-- `_bmad-output/planning-artifacts/epics.md` — 7 dated sites (AD-12 ×3, register ×2, tuning row, 4-path note)
+- `_bmad-output/initiative-smpp-companions/…/ARCHITECTURE-SPINE.md` — 18 dated amendment sites (AD-4/5/8/10/11/12×2/22/28/33/36 + register ×2 + conventions + module/package maps + deployment graph + deferred row)
+- `_bmad-output/initiative-smpp-companions/…/.memlog.md` — one T1+T2 `(amendment)` entry (append-only)
+- `_bmad-output/initiative-smpp-companions/archive-v6/epics.md` — 7 dated sites (AD-12 ×3, register ×2, tuning row, 4-path note)
 - `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md` — §4.2/§4.3 retirement banners + 22 row statuses/notes (incl. SEC-005 inversion, OBS-018 retirement)
 
 **T4 (2026-08-28):**
@@ -525,9 +525,9 @@ Population rule (the frozen I/O row): every guard whose neuter site this story R
 - `proxy/src/test/java/smpp/companion/proxy/relay/BindInterceptorTest.java`, `BindInterceptorForwardRoleTest.java`, `JsmppA1OracleTest.java`, `RelayA1SmokeTest.java`, `TlsModesLoopbackE2eTest.java`, `MockSmsc.java`, `JsmppSmscServer.java` — `CapturingRelayObserver` refs + DisplayNames/assertions/prose swept
 - `proxy/src/test/java/smpp/companion/proxy/relay/netty/RelayPipelineInitializersTest.java`, `RelayChannelOptionsTest.java`, `RelayServerLifecycleTest.java` — pipeline DisplayName/assertion sweeps ("post-flip plane" → "post-couple plane", "one spliced data plane" → "one coupled data plane", "data-plane splice" → "data-plane relay"); the lifecycle-test's incidental flip lines deliberately kept (inventoried)
 - `proxy/src/test/java/smpp/companion/proxy/testsupport/RelayTestFixtures.java`, `proxy/src/test/java/smpp/companion/proxy/observability/ObservabilityLayerRulesTest.java`, `proxy/src/test/java/smpp/companion/proxy/bootstrap/PreviewFeatureCompileGateTest.java` — observer-type refs renamed; "egress-leg flipper" → "couple unit"; "data-plane splice" → "data-plane relay"
-- `_bmad-output/planning-artifacts/architecture/…/ARCHITECTURE-SPINE.md` — AD-25 + AD-2 + AD-27 dated AMENDED markers (titles + rules); dated wording notes on AD-1/AD-8/AD-32; plain sweeps at the preamble/Design-Paradigm/mermaid + AD-3/5/7/9/19/22/23 + register ×2 + module map + Deferred row
-- `_bmad-output/planning-artifacts/architecture/…/.memlog.md` — one T4 `(amendment)` entry (append-only) with the full Propagated list + survivor dispositions
-- `_bmad-output/planning-artifacts/epics.md` — 12 dated sites (FR-TRANSIT-1, SEC-2, REL-1, Language/Runtime, module-map token, AD summary-table note + 7 rows, FR-coverage line, Epic-2 goal/NFR/packages, Epic-4 packages, register outage row, Deferred DLR row)
+- `_bmad-output/initiative-smpp-companions/…/ARCHITECTURE-SPINE.md` — AD-25 + AD-2 + AD-27 dated AMENDED markers (titles + rules); dated wording notes on AD-1/AD-8/AD-32; plain sweeps at the preamble/Design-Paradigm/mermaid + AD-3/5/7/9/19/22/23 + register ×2 + module map + Deferred row
+- `_bmad-output/initiative-smpp-companions/…/.memlog.md` — one T4 `(amendment)` entry (append-only) with the full Propagated list + survivor dispositions
+- `_bmad-output/initiative-smpp-companions/archive-v6/epics.md` — 12 dated sites (FR-TRANSIT-1, SEC-2, REL-1, Language/Runtime, module-map token, AD summary-table note + 7 rows, FR-coverage line, Epic-2 goal/NFR/packages, Epic-4 packages, register outage row, Deferred DLR row)
 - `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md` — dated vocabulary-note banner at the doc head (rows read through it)
 
 **T5 (2026-08-28):**
@@ -549,9 +549,9 @@ Population rule (the frozen I/O row): every guard whose neuter site this story R
 - `proxy/src/test/java/smpp/companion/proxy/relay/BindInterceptorTest.java` — 3 ctor sites re-pointed; pipeline/RELAY-002c prose swept
 - `proxy/src/test/java/smpp/companion/proxy/relay/BindInterceptorForwardRoleTest.java` — `pipeline(...)` helper ctor re-pointed; unused `Direction` import pruned
 - `proxy/src/test/java/smpp/companion/proxy/testsupport/RelayTestFixtures.java`, `observability/CapturingRelayObserver.java`, `relay/RelayA1SmokeTest.java` — javadoc/prose re-points (no assertion changes)
-- `_bmad-output/planning-artifacts/architecture/…/ARCHITECTURE-SPINE.md` — AD-25 dated AMENDED marker (rule ×2 sites + structural-by-type) sweeping the Design-Paradigm bullet, mermaid ×3, AD-7 (dated note), AD-27, module map
-- `_bmad-output/planning-artifacts/architecture/…/.memlog.md` — one T5 `(amendment)` entry (append-only) with the full Propagated list
-- `_bmad-output/planning-artifacts/epics.md` — 2 dated re-points (module-map `relay/` parenthetical, AD-25 summary row; mirror bullets stay frozen)
+- `_bmad-output/initiative-smpp-companions/…/ARCHITECTURE-SPINE.md` — AD-25 dated AMENDED marker (rule ×2 sites + structural-by-type) sweeping the Design-Paradigm bullet, mermaid ×3, AD-7 (dated note), AD-27, module map
+- `_bmad-output/initiative-smpp-companions/…/.memlog.md` — one T5 `(amendment)` entry (append-only) with the full Propagated list
+- `_bmad-output/initiative-smpp-companions/archive-v6/epics.md` — 2 dated re-points (module-map `relay/` parenthetical, AD-25 summary row; mirror bullets stay frozen)
 - `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md` — dated split note appended to the T4 vocabulary banner
 
 **T6 (2026-08-29):**
@@ -566,8 +566,8 @@ Population rule (the frozen I/O row): every guard whose neuter site this story R
 - `proxy/src/test/java/smpp/companion/proxy/relay/RelayStateManagerTest.java` — NEW (4 rows: hygiene-before-Won + idempotence, Lost-without-a-pair, settle-wipes-without-cancelling, the register assert)
 - `proxy/src/test/java/smpp/companion/proxy/relay/ConnectionRegistryTest.java` — +1 row (`answeredDerivesFromCoupledOrTearingDown`)
 - `proxy/src/test/java/smpp/companion/proxy/relay/CoupledPairHarness.java`, `BindInterceptorTest.java`, `BindInterceptorForwardRoleTest.java`, `RelayIngressHandlerTest.java`, `netty/RelayPipelineInitializersTest.java`, `testsupport/RelayTestFixtures.java` — manager wiring re-points (harness records carry the manager; zero assertion changes)
-- `_bmad-output/planning-artifacts/architecture/…/ARCHITECTURE-SPINE.md` — AD-8 dated AMENDED marker + the module-map `relay/` line's dated note
-- `_bmad-output/planning-artifacts/architecture/…/.memlog.md` — one T6 `(amendment)` entry (append-only) with the full Propagated list + gates
+- `_bmad-output/initiative-smpp-companions/…/ARCHITECTURE-SPINE.md` — AD-8 dated AMENDED marker + the module-map `relay/` line's dated note
+- `_bmad-output/initiative-smpp-companions/…/.memlog.md` — one T6 `(amendment)` entry (append-only) with the full Propagated list + gates
 
 **T8 (2026-08-29):**
 - `proxy/src/test/java/smpp/companion/proxy/security/RopcSlice.java` — the three interop arms deleted (JWKS verify/fetch/cache/refresh + the forked subtask; `adjudicateByIntrospection`/`introspectRequest`; the `useMtlsClientAuth` no-secret path); `SliceConfig` → `(tokenEndpoint, clientId, clientSecret)` with mandatory secret; `adjudicateIssuedToken` (the structural three-segment gate) added; `cancelHttp` re-worded (token exchange alone); Nimbus imports pruned to `JSONObjectUtils`; class javadoc re-pointed to the amended contract
@@ -582,8 +582,8 @@ Population rule (the frozen I/O row): every guard whose neuter site this story R
 - `proxy/src/test/resources/keycloak/realm-smpp-companions.json` — the client-x509 Client B block deleted; Client A name swept
 - `proxy/src/test/resources/keycloak/README.md` — amended-contract banner, 3-path tables, transport-cert wording; the dated Findings kept with a historical preamble
 - `proxy/src/test/resources/keycloak/certs/generate.sh` — client-cert comments re-worded (transport identity; the cert itself unchanged)
-- `_bmad-output/planning-artifacts/architecture/…/ARCHITECTURE-SPINE.md` — AD-12 ratification marker EXTENDED (2026-08-29 supersession) + the register ROPC row's dated update
-- `_bmad-output/planning-artifacts/architecture/…/.memlog.md` — one T8 `(amendment)` entry (append-only): the disposition reversal + the full removal/pin/fixture record + gates
+- `_bmad-output/initiative-smpp-companions/…/ARCHITECTURE-SPINE.md` — AD-12 ratification marker EXTENDED (2026-08-29 supersession) + the register ROPC row's dated update
+- `_bmad-output/initiative-smpp-companions/…/.memlog.md` — one T8 `(amendment)` entry (append-only): the disposition reversal + the full removal/pin/fixture record + gates
 
 **T9 (2026-08-29):**
 - `proxy/src/main/java/smpp/companion/proxy/security/OidcStartupDiscovery.java` — DELETED whole (the probe + the nested `OidcProviderMetadata` record)
@@ -599,24 +599,24 @@ Population rule (the frozen I/O row): every guard whose neuter site this story R
 - `proxy/src/test/java/smpp/companion/proxy/security/RopcBindCredentialVerifierLiveTest.java` — ctor re-point; "fully live" javadoc clause re-pointed to the derived endpoint
 - `proxy/src/test/java/smpp/companion/proxy/testsupport/OidcDiscoveryStandIn.java` — re-purposed (dated javadoc note; `discoveryHits()` counter on the never-hit metadata context; `url()`/`fixtureServerSslContext()` unchanged)
 - `proxy/src/test/java/smpp/companion/proxy/config/TestCompanionConfigs.java`, `testsupport/RelayTestFixtures.java` — javadoc re-points (no startup wire call; the CA-anchor trust story)
-- `_bmad-output/planning-artifacts/architecture/…/ARCHITECTURE-SPINE.md` — AD-12 probe-clause SUPERSEDED marker (the surviving https clause re-worded to bind-time) + AD-36 dated wording note + the module-map `security/` line re-worded
-- `_bmad-output/planning-artifacts/architecture/…/.memlog.md` — one T9 `(amendment)` entry (append-only): the full removal/derivation/WARN/documentation record + Propagated list + gates
-- `_bmad-output/planning-artifacts/epics.md` — the operative SEC-3 row's dated note (the `[AD-12]` mirror bullets stay frozen, flagged)
-- `_bmad-output/implementation-artifacts/deferred-work.md` — "Evaluate an OIDC-discovery/parsing library" `**✅ RESOLVED … SUPERSEDED BY REMOVAL**` marker (the verbatim owner note kept as history)
+- `_bmad-output/initiative-smpp-companions/…/ARCHITECTURE-SPINE.md` — AD-12 probe-clause SUPERSEDED marker (the surviving https clause re-worded to bind-time) + AD-36 dated wording note + the module-map `security/` line re-worded
+- `_bmad-output/initiative-smpp-companions/…/.memlog.md` — one T9 `(amendment)` entry (append-only): the full removal/derivation/WARN/documentation record + Propagated list + gates
+- `_bmad-output/initiative-smpp-companions/archive-v6/epics.md` — the operative SEC-3 row's dated note (the `[AD-12]` mirror bullets stay frozen, flagged)
+- `_bmad-output/initiative-smpp-companions/deferred-work.md` — "Evaluate an OIDC-discovery/parsing library" `**✅ RESOLVED … SUPERSEDED BY REMOVAL**` marker (the verbatim owner note kept as history)
 
 **T7 (2026-08-29):**
-- `_bmad-output/implementation-artifacts/deferred-work.md` — the F13 RESOLVED marker (Story 3.3 T6/`35fd64d` attribution + the not-claimed idle-timeout clause re-homed to Epic-4); the four 2026-08-27 story-text-pass RESOLVED markers (executed by `cda2013`); the F7 DISPOSITION marker (D4 → RE-HOMED, with the adapter settlement-guarantee → T6 hygiene → losing-race-release chain as the source-level mitigation)
+- `_bmad-output/initiative-smpp-companions/deferred-work.md` — the F13 RESOLVED marker (Story 3.3 T6/`35fd64d` attribution + the not-claimed idle-timeout clause re-homed to Epic-4); the four 2026-08-27 story-text-pass RESOLVED markers (executed by `cda2013`); the F7 DISPOSITION marker (D4 → RE-HOMED, with the adapter settlement-guarantee → T6 hygiene → losing-race-release chain as the source-level mitigation)
 - `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md` — SEC-030 dated Status-RETIRED note (the T2-flagged TEA gap: both-tier 8705 removal, mandatory `client_secret`, the transport-cert role, the SEC-095 parenthetical flagged as history)
 
 **T10 (2026-08-30):**
-- `_bmad-output/implementation-artifacts/3-4-relay-refactoring-round.md` — this file only: T10 ticked; the RED-on-neuter mutation ledger filled (17 fresh rows + the struck retired-guard rows + the stands inventory); Dev Agent Record / Debug Log / Completion Notes / File List entries. **ZERO source changes** — a mutation-only round: every neuter was restored `cmp`-verified byte-identical from its `/tmp/t10-backups` master (`git status proxy/src` empty; `grep -rn "MUTATED" proxy/src` empty).
+- `_bmad-output/initiative-smpp-companions/tickets/epic-secure-the-transit/tickets/story-relay-refactoring-round-plan.md` — this file only: T10 ticked; the RED-on-neuter mutation ledger filled (17 fresh rows + the struck retired-guard rows + the stands inventory); Dev Agent Record / Debug Log / Completion Notes / File List entries. **ZERO source changes** — a mutation-only round: every neuter was restored `cmp`-verified byte-identical from its `/tmp/t10-backups` master (`git status proxy/src` empty; `grep -rn "MUTATED" proxy/src` empty).
 
 **T11 (2026-08-31):**
-- `_bmad-output/implementation-artifacts/3-4-relay-refactoring-round.md` — this file only: T11 ticked; the Dev Agent Record / Debug Log / Completion Notes / File List entries (the per-question goals-met evidence, the scatter-map diff, and the finder-pass dispositions AC12 requires). **ZERO source changes** — an analysis-only round: every claim verified by grep/read against the working tree and the `cda2013` baselines (`RelayHandler.java`, `BindInterceptor.java`); the final gates re-proven green on the unchanged post-T10 tree; `git status proxy/src` stays empty.
+- `_bmad-output/initiative-smpp-companions/tickets/epic-secure-the-transit/tickets/story-relay-refactoring-round-plan.md` — this file only: T11 ticked; the Dev Agent Record / Debug Log / Completion Notes / File List entries (the per-question goals-met evidence, the scatter-map diff, and the finder-pass dispositions AC12 requires). **ZERO source changes** — an analysis-only round: every claim verified by grep/read against the working tree and the `cda2013` baselines (`RelayHandler.java`, `BindInterceptor.java`); the final gates re-proven green on the unchanged post-T10 tree; `git status proxy/src` stays empty.
 
 **Chunk C + flip (2026-09-01):**
 - `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md` — the SEC-002 dated wording note appended (F1: the one T2-promised amendment artifact that had not landed)
-- `_bmad-output/planning-artifacts/epics.md` — the module-map observability row's stray close-paren dropped (F2)
-- `_bmad-output/implementation-artifacts/3-4-relay-refactoring-round.md` — this file: the three `peerOf`-sanction cross-refs re-pointed (F3: `:196` + the three echoes); the chunk-C Review Findings section; the chunk-A header's "chunk C pending" clause closed; the Debug Log flip entry; `status: done`
-- `_bmad-output/implementation-artifacts/sprint-status.yaml` — `3-4-relay-refactoring-round: done` + `epic-3: done` (3.4 was the epic's last story key; 3.1 ran out-of-band)
+- `_bmad-output/initiative-smpp-companions/archive-v6/epics.md` — the module-map observability row's stray close-paren dropped (F2)
+- `_bmad-output/initiative-smpp-companions/tickets/epic-secure-the-transit/tickets/story-relay-refactoring-round-plan.md` — this file: the three `peerOf`-sanction cross-refs re-pointed (F3: `:196` + the three echoes); the chunk-C Review Findings section; the chunk-A header's "chunk C pending" clause closed; the Debug Log flip entry; `status: done`
+- `_bmad-output/initiative-smpp-companions/archive-v6/sprint-status.yaml` — `3-4-relay-refactoring-round: done` + `epic-3: done` (3.4 was the epic's last story key; 3.1 ran out-of-band)
 - **ZERO `proxy/src` changes** — a docs-only round: `git status proxy/src` empty; the final gates re-run on the post-chunk-C tree as the flip's green proof.

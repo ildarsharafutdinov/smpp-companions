@@ -8,7 +8,7 @@ route: 'dispatch'
 baseline_revision: 73e4813daf1138c7825041b65f2707518bbcf11f
 review_loop_iteration: 0
 context:
-  - {project-root}/_bmad-output/implementation-artifacts/epic-6-context.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-6-context.md
   - {project-root}/_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md
 ---
 
@@ -592,7 +592,7 @@ T5 completion notes (2026-09-18):
   opensmppbox use case; T2/T3 append to it.
 - `sandbox/README.ru.md` — Russian translation of the README (EN normative; owner addition
   2026-09-17).
-- `_bmad-output/implementation-artifacts/6-3-kannel-sandbox.md` — T1 checkbox + this record.
+- `_bmad-output/initiative-smpp-companions/tickets/epic-correct-and-document-the-proxy/tickets/story-kannel-sandbox-plan.md` — T1 checkbox + this record.
 
 T2 (2026-09-17) additions/changes:
 
@@ -618,7 +618,7 @@ T2 (2026-09-17) additions/changes:
   deny) and the Keycloak teardown/regeneration semantics.
 - `sandbox/README.ru.md` — the Russian twin of every T2 change above (docs/ru conventions;
   EN normative).
-- `_bmad-output/implementation-artifacts/6-3-kannel-sandbox.md` — T2 checkbox + this record.
+- `_bmad-output/initiative-smpp-companions/tickets/epic-correct-and-document-the-proxy/tickets/story-kannel-sandbox-plan.md` — T2 checkbox + this record.
 
 T3 (2026-09-17) additions/changes:
 
@@ -636,7 +636,7 @@ T3 (2026-09-17) additions/changes:
   normative).
 - `sandbox/compose.yml` — the header comment's delta list trued to name the MO-routing conf
   delta (no service change).
-- `_bmad-output/implementation-artifacts/6-3-kannel-sandbox.md` — T3 checkbox + this record.
+- `_bmad-output/initiative-smpp-companions/tickets/epic-correct-and-document-the-proxy/tickets/story-kannel-sandbox-plan.md` — T3 checkbox + this record.
 
 T4 (2026-09-17) additions/changes:
 
@@ -645,12 +645,12 @@ T4 (2026-09-17) additions/changes:
   journeys" with rows **E2E-002..E2E-005** (each `[manual rig — Story 6.3]` with its
   live-executed Status bullet), the §1.1/§1.2 tallies amended 254 → 258, and §9.4's A-1
   testability-boundary dated parenthetical.
-- `_bmad-output/implementation-artifacts/epic-6-context.md` — regenerated to as-built: the dated
+- `_bmad-output/initiative-smpp-companions/archive-v6/epic-6-context.md` — regenerated to as-built: the dated
   regeneration comment, the Goal status line, the 6.3 DONE summary.
 - `sandbox/README.md` + `sandbox/README.ru.md` — the status headers trued to T1–T4 (T4's record:
   the clean-build GREEN proof, the catalog rows, the epic-context regeneration); no other content
   touched.
-- `_bmad-output/implementation-artifacts/6-3-kannel-sandbox.md` — T4 checkbox + this record.
+- `_bmad-output/initiative-smpp-companions/tickets/epic-correct-and-document-the-proxy/tickets/story-kannel-sandbox-plan.md` — T4 checkbox + this record.
 
 T5 (2026-09-18) additions/changes:
 
@@ -670,7 +670,7 @@ T5 (2026-09-18) additions/changes:
   §8 troubleshooting rows (SEC-060 unreadable mount, typo'd `-v` directory, metrics collision,
   composed reverse-down); §9's docker-container teardown paragraph; §10 deltas item 6 (EN) /
   item 7 (RU, after the translation item).
-- `_bmad-output/implementation-artifacts/6-3-kannel-sandbox.md` — T5 checkbox + this record.
+- `_bmad-output/initiative-smpp-companions/tickets/epic-correct-and-document-the-proxy/tickets/story-kannel-sandbox-plan.md` — T5 checkbox + this record.
 
 T6 (2026-09-19, owner-added) additions/changes — docs only, zero Gradle/main-source touch:
 
@@ -686,6 +686,6 @@ T6 (2026-09-19, owner-added) additions/changes — docs only, zero Gradle/main-s
   "Start here" orientation tables; §5.6 trued to the use-case vocabulary; the term sweep
   across living prose (connect/coupling/use case; the dated T1–T5 status entries left as
   history).
-- `_bmad-output/implementation-artifacts/6-3-kannel-sandbox.md` — T6 checkbox + this record.
+- `_bmad-output/initiative-smpp-companions/tickets/epic-correct-and-document-the-proxy/tickets/story-kannel-sandbox-plan.md` — T6 checkbox + this record.
   Evidence: command-line diffs vs HEAD clean for all six runbooks; link check green; RU
   conformance sweep green; `./gradlew clean build --console=plain` GREEN (3m 7s).

@@ -8,7 +8,7 @@ route: 'dispatch'
 baseline_revision: '7c932aee485cd3927fb39a74ffaf78c42936bf70'
 review_loop_iteration: 0
 context:
-  - {project-root}/_bmad-output/implementation-artifacts/epic-8-context.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-8-context.md
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">
@@ -61,7 +61,7 @@ context:
 - `sandbox/README.md` + `README.ru.md` -- §4 :197 `up -d --build`; §5.2 :322-349 host-run jar (local by nature — stays); §5.5 :443-491 and §5.6 :493-528 (`dockerImage` → `smpp-proxy:local`; jar bind-mount :499-502 becomes the optional dev loop); §3 port rows :168-186; RU twins mirror the same sections.
 - `sandbox/runbooks/{reverse-mode-b,forward-reverse-mode-a,forward-reverse-mode-c}.md` + `.ru.md` -- local-build prerequisites throughout (e.g. reverse-mode-b :48 gradlew build, :54 `up --build`, :164 jar-swap rebuild) + image refs.
 - `docs/deployment-guide.md:57-78,194-268,429-441` -- Shape 2 local-image refs; :429-441 names this story's subject as "the future home of any digest pin … release/publish tooling, which deliberately does not exist yet" — update to the resolved keep-mutable-tag decision.
-- `_bmad-output/implementation-artifacts/deferred-work.md:809,812,913` -- the entries this story settles (image-task wiring stance, digest-pin decision, compose-config CI wiring); `:910` (the `_max` test) stays open for a standalone commit per Q7.
+- `_bmad-output/initiative-smpp-companions/deferred-work.md:809,812,913` -- the entries this story settles (image-task wiring stance, digest-pin decision, compose-config CI wiring); `:910` (the `_max` test) stays open for a standalone commit per Q7.
 - `.github/` -- does not exist yet; all three workflow files are new.
 
 ## Tasks & Acceptance

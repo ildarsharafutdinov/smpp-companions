@@ -15,13 +15,13 @@ project: smpp-companions
 date: 2026-07-23
 documentsIncluded:
   prd:
-    - _bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/prd.md
-    - _bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/addendum.md
+    - _bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md
+    - _bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/addendum.md
   architecture:
-    - _bmad-output/planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/ARCHITECTURE-SPINE.md
-    - _bmad-output/planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/walkthrough.md
+    - _bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md
+    - _bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/walkthrough.md
   epics:
-    - _bmad-output/planning-artifacts/epics.md
+    - _bmad-output/initiative-smpp-companions/archive-v6/epics.md
   ux: N/A  # headless product (PRD non-goal: no UI; OBS-3: no management API)
 ---
 
@@ -35,12 +35,12 @@ documentsIncluded:
 ### Document Inventory
 
 **PRD** (folder form — single canonical PRD, not sharded):
-- `prds/prd-smpp-companions-2026-07-18/prd.md` — 29,255 B, 2026-07-20 *(binding contract)*
+- `prds/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md` — 29,255 B, 2026-07-20 *(binding contract)*
 - `prds/prd-smpp-companions-2026-07-18/addendum.md` — 8,907 B, 2026-07-20 *(part of binding contract)*
 - Supporting: reconcile-* / review-* process docs; `.perf-anchors.json`, `.source-map.json`, `.memlog.md`
 
 **Architecture** (folder form — single spine):
-- `architecture/architecture-smpp-companions-2026-07-19/ARCHITECTURE-SPINE.md` — 63,882 B, 2026-07-23 *(binding build substrate)*
+- `architecture/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md` — 63,882 B, 2026-07-23 *(binding build substrate)*
 - `architecture/architecture-smpp-companions-2026-07-19/walkthrough.md` — 14,559 B, 2026-07-20 *(binding substrate)*
 - `reviews/` — 12 adversarial/security/rubric/webverify/lint/reconcile/update artifacts (2026-07-19 → 2026-07-23); `.memlog.md`
 
@@ -366,4 +366,4 @@ This assessment identified **7 issues** (0 critical, 0 major, 7 minor) across **
 ---
 **Assessed by:** Implementation Readiness skill (PM requirements-traceability persona) + adversarial multi-agent epic-quality review
 **Date:** 2026-07-23
-**Report:** `_bmad-output/planning-artifacts/implementation-readiness-report-2026-07-23.md`
+**Report:** `_bmad-output/initiative-smpp-companions/implementation-readiness-report-2026-07-23.md`

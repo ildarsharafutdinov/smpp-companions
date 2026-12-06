@@ -94,7 +94,7 @@ Error Prone runs dataflow analysis on every `javac` invocation, adding measurabl
 - **JSpecify-alone** — documentation-only; needs a checker.
 
 ### References
-- [Source: `_bmad-output/planning-artifacts/architecture/.../ARCHITECTURE-SPINE.md`#AD-35]
+- [Source: `_bmad-output/initiative-smpp-companions/.../ARCHITECTURE-SPINE.md`#AD-35]
 - 2026-07-25 null-safety feasibility analysis + adversarial `create-story:validate` pass (this session)
 - https://spring.io/blog/2025/03/10/null-safety-in-spring-apps-with-jspecify-and-null-away
 - https://github.com/uber/NullAway (JSpecify wiki); https://errorprone.info
@@ -164,7 +164,7 @@ Error Prone runs dataflow analysis on every `javac` invocation, adding measurabl
   No preview-USING source in scope, so EP does not analyze preview code today (Epic 2 re-verify noted).
 - **Deferred (non-blocking):** enabling EP surfaces one pre-existing `[StringCaseLocaleUsage]` WARNING
   in `GoldenVectorCorpusTest.java:67` (test code, outside null-safety scope); build stays green. Logged
-  in `_bmad-output/implementation-artifacts/deferred-work.md`.
+  in `_bmad-output/initiative-smpp-companions/deferred-work.md`.
 - **Commits:** all Task 0–5 changes are UNCOMMITTED in the working tree, awaiting commit direction
   (standing rule: commit only when asked). `party-mode/` remains untracked/excluded.
 
@@ -183,7 +183,7 @@ Error Prone runs dataflow analysis on every `javac` invocation, adding measurabl
 - `proxy/src/main/java/smpp/companion/proxy/observability/package-info.java` — M: `@NullMarked`.
 - `proxy/src/main/java/smpp/companion/proxy/relay/package-info.java` — M: `@NullMarked`.
 - `proxy/src/main/java/smpp/companion/proxy/security/package-info.java` — M: `@NullMarked`.
-- `_bmad-output/implementation-artifacts/deferred-work.md` — M: Story 1.4 deferred item.
+- `_bmad-output/initiative-smpp-companions/deferred-work.md` — M: Story 1.4 deferred item.
 
 ## Change Log
 - 2026-07-25 — Story 1.4 created (null-safety feasibility analysis → AD-35 → this story). CODEC-040 `org.jspecify` whitelist applied as setup (uncommitted; an IMPLEMENTATION change committed with the gate wiring — Task 0 — not the docs-only kickoff).

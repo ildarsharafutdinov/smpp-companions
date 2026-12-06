@@ -8,9 +8,9 @@ route: 'dispatch'
 baseline_revision: e30862d2a92996e82650a87432d571c672b73286
 review_loop_iteration: 0
 context:
-  - {project-root}/_bmad-output/implementation-artifacts/epic-6-context.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-6-context.md
   - {project-root}/_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md
-  - {project-root}/_bmad-output/implementation-artifacts/deferred-work.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/deferred-work.md
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">
@@ -71,9 +71,9 @@ context:
 - `proxy/src/test/java/smpp/companion/proxy/bootstrap/PackagedBootSmokeTest.java` + `proxy/src/test/java/.../docker/` (`DockerImageBootSmokeTest`, `DockerSecretsE2eTest`) -- the launch recipes the guide mirrors BY HAND (mounts, perms, published port, expected observations, exit semantics) — the BH15 source of truth.
 - `proxy/src/test/java/smpp/companion/proxy/relay/A1CarrierPlanDocsTest.java` -- the LEGACY docs gate pinning the A-1 plan's falsifiable substrings; must stay GREEN through the refresh; NOT a pattern for new tests.
 - `docs/a-1-carrier-test-plan.md` -- refreshed in place (OBS-035/036/037 shape intact).
-- `_bmad-output/planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/ARCHITECTURE-SPINE.md` -- AD-17 matrix, AD-18, AD-31, AD-32/33 wire contracts, AD-34 cipher defaults, AD-30 formula, the Accepted-Risk Register (ROPC/Mode B/preview-STS entries the docs mirror).
+- `_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md` -- AD-17 matrix, AD-18, AD-31, AD-32/33 wire contracts, AD-34 cipher defaults, AD-30 formula, the Accepted-Risk Register (ROPC/Mode B/preview-STS entries the docs mirror).
 - `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md` -- the rows this story closes: OBS-029..034 (docs pages), SEC-065/049 (runbook content), OBS-035..037 (refresh note), DEPLOY-005/009/015 (the evidence the guide points at); PERF-070/071 boundary (Epic 7's).
-- `_bmad-output/implementation-artifacts/deferred-work.md` -- the 5.2 close-out section: the three defers this story routes + BH6; markers updated at T4.
+- `_bmad-output/initiative-smpp-companions/deferred-work.md` -- the 5.2 close-out section: the three defers this story routes + BH6; markers updated at T4.
 
 ## Tasks & Acceptance
 
@@ -167,6 +167,6 @@ glm-5.2[1m] via Claude Code, 2026-09-12 — T1 execution (`docs/configuration.md
 - `docs/README.md` — created (T4, the dispatch-decision index).
 - `docs/ru/configuration.md`, `docs/ru/a-1-carrier-test-plan.md`, `docs/ru/operator-jvm-flag-contract.md` — created (T1; the owner-directed ru translation round, 2026-09-13 owner note — English originals normative, terminology per the docs/ru glossary).
 - `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md` — dated markers (T4): the header row-status note; OBS-029..034 + SEC-065/SEC-049 OWNER-AMENDED; OBS-035/036/037 refresh notes.
-- `_bmad-output/implementation-artifacts/deferred-work.md` — 5.2 close-out markers (T4): BH6 + BH15 ✅ RESOLVED-here; journey-widening + BH7 ↳ re-homed to 6.2; plus the readability-pass owner-note section (2026-09-13).
-- `_bmad-output/implementation-artifacts/epic-6-context.md` — regenerated to as-built (T4).
+- `_bmad-output/initiative-smpp-companions/deferred-work.md` — 5.2 close-out markers (T4): BH6 + BH15 ✅ RESOLVED-here; journey-widening + BH7 ↳ re-homed to 6.2; plus the readability-pass owner-note section (2026-09-13).
+- `_bmad-output/initiative-smpp-companions/archive-v6/epic-6-context.md` — regenerated to as-built (T4).
 

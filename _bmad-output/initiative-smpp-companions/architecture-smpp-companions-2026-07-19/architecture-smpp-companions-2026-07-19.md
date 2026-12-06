@@ -24,11 +24,11 @@ binds:
   - OPS-1..2
   - OBS-1..3
 sources:
-  - _bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/prd.md
-  - _bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/addendum.md
-  - _bmad-output/planning-artifacts/briefs/brief-smpp-companions-2026-07-18/brief.md
-  - _bmad-output/planning-artifacts/briefs/brief-smpp-companions-2026-07-18/addendum.md
-  - _bmad-output/brainstorming/brainstorm-smpp-security-proxy-2026-07-18/brainstorm-intent.md
+  - _bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md
+  - _bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/addendum.md
+  - _bmad-output/initiative-smpp-companions/brief-smpp-companions-2026-07-18/brief-smpp-companions-2026-07-18.md
+  - _bmad-output/initiative-smpp-companions/brief-smpp-companions-2026-07-18/addendum.md
+  - _bmad-output/initiative-smpp-companions/brainstorm-smpp-security-proxy-2026-07-18/brainstorm-intent.md
 companions:
   - walkthrough.md
 title: 'Companions v1 — SMPP 3.4 Security-Transit Proxy'

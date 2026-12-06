@@ -8,9 +8,9 @@ route: 'dispatch'
 baseline_revision: d52b4a5020a9b7cb940feeb1f46041130f10ece0
 review_loop_iteration: 0
 context:
-  - {project-root}/_bmad-output/implementation-artifacts/epic-6-context.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-6-context.md
   - {project-root}/_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md
-  - {project-root}/_bmad-output/implementation-artifacts/deferred-work.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/deferred-work.md
 ---
 
 <frozen-after-approval reason="human-owned intent — do not modify unless human renegotiates">
@@ -77,8 +77,8 @@ context:
 - `docs/deployment-guide.md` -- the T4 true-up target: §"What is machine-proven about these shapes" (L441-463, the paragraph naming this story) + the missing conformance-run instructions (L33's own pointer); voice precedent for any new section.
 - `docs/README.md` -- L31's "packaged-shape conformance-run instructions (Story 6.2 owns the journey matrix)" promise — the index line T4 trues.
 - `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md` -- E2E-001 (§8, L1680-1686, the unmarked P1 row) + DEPLOY-005 (L1410-1415, the scope-honesty sentence T4 amends) get the dated close-out markers; header row-status note per the count convention.
-- `_bmad-output/implementation-artifacts/deferred-work.md` -- BH7 (L798-805), 5.2 close-out #1 journey-widening (L774-783), the 3.3 ROPC-through-TLS entry (L626-627, closed by T2's default shape), the dockerImage-outside-check guard (L784-786 — do NOT "fix").
-- `_bmad-output/implementation-artifacts/epic-6-context.md` -- regenerated to as-built at close-out (the 6.1 T4 precedent).
+- `_bmad-output/initiative-smpp-companions/deferred-work.md` -- BH7 (L798-805), 5.2 close-out #1 journey-widening (L774-783), the 3.3 ROPC-through-TLS entry (L626-627, closed by T2's default shape), the dockerImage-outside-check guard (L784-786 — do NOT "fix").
+- `_bmad-output/initiative-smpp-companions/archive-v6/epic-6-context.md` -- regenerated to as-built at close-out (the 6.1 T4 precedent).
 - `proxy/src/main/**`, `build.gradle.kts`, `buildSrc/**` -- NOTHING here changes (explicit no-op entries; the Gradle-inert claim is itself a check).
 
 ## Tasks & Acceptance
@@ -218,7 +218,7 @@ GLM 5.2 (`glm-5.2`) — background subagent via the Claude Agent SDK, dispatched
 - `proxy/src/test/java/smpp/companion/proxy/testsupport/DockerRig.java` — NEW: the folded rig (BH7).
 - `proxy/src/test/java/smpp/companion/proxy/bootstrap/DockerImageBootSmokeTest.java` — re-pointed; private rig block deleted.
 - `proxy/src/test/java/smpp/companion/proxy/bootstrap/DockerSecretsE2eTest.java` — re-pointed; private rig block deleted.
-- `_bmad-output/implementation-artifacts/6-2-composed-packaged-conformance.md` — T1 checkbox + this record (plus the dispatch-time `in-progress` status flip riding along).
+- `_bmad-output/initiative-smpp-companions/tickets/epic-correct-and-document-the-proxy/tickets/story-composed-packaged-conformance-plan.md` — T1 checkbox + this record (plus the dispatch-time `in-progress` status flip riding along).
 - `proxy/src/test/java/smpp/companion/proxy/bootstrap/ComposedChainE2eTest.java` — NEW (T2): the E2E-001 in-JVM composed suite (3 rows: allow / auth-deny / REQUIRE-negative; the two-context rig + the stdout-JSON capture + the jSMPP/raw-socket ESME split).
 - `proxy/src/test/java/smpp/companion/proxy/config/TestCompanionConfigs.java` — `args()` widened to public for the cross-package composed consumer (the spec's sanctioned one-line test change; javadoc names it).
 - `proxy/src/test/java/smpp/companion/proxy/bootstrap/ComposedPackagedE2eTest.java` — NEW (T3): the E2E-001 packaged JAR rung (two `java -jar` subprocesses under `OPERATOR_JVM_FLAGS`, file-path secrets; allow + auth-DENY rows; SIGTERM each → ordered drain → 143).
@@ -230,6 +230,6 @@ GLM 5.2 (`glm-5.2`) — background subagent via the Claude Agent SDK, dispatched
 - `docs/deployment-guide.md` — T4: machine-proven section trued to the new matrix (E2E-001 bullet + the honest not-covered paragraph), the conformance-run section added (and executed from the page), the status header + oracle list dated.
 - `docs/README.md` — T4: the deployment-guide index row gains the conformance-run mention; the not-here line's "Story 6.2 owns the journey matrix" deferral replaced by the pointer to the guide's section.
 - `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md` — T4: header row-status note (2026-09-16); E2E-001 LANDED marker (six technique notes); DEPLOY-005 scope-honesty amended (second dated Status marker).
-- `_bmad-output/implementation-artifacts/deferred-work.md` — T4: BH7 ✅ RESOLVED, journey-widening ✅ RESOLVED, the 3.3 ROPC-through-TLS entry ✅ RESOLVED (the dockerImage-outside-check entry deliberately untouched).
-- `_bmad-output/implementation-artifacts/epic-6-context.md` — T4: regenerated to as-built (dated comment, Goal status, the 6.2 story bullet).
-- `_bmad-output/implementation-artifacts/6-2-composed-packaged-conformance.md` — T4 checkbox + this record (uncommitted per the run's no-commit constraint).
+- `_bmad-output/initiative-smpp-companions/deferred-work.md` — T4: BH7 ✅ RESOLVED, journey-widening ✅ RESOLVED, the 3.3 ROPC-through-TLS entry ✅ RESOLVED (the dockerImage-outside-check entry deliberately untouched).
+- `_bmad-output/initiative-smpp-companions/archive-v6/epic-6-context.md` — T4: regenerated to as-built (dated comment, Goal status, the 6.2 story bullet).
+- `_bmad-output/initiative-smpp-companions/tickets/epic-correct-and-document-the-proxy/tickets/story-composed-packaged-conformance-plan.md` — T4 checkbox + this record (uncommitted per the run's no-commit constraint).

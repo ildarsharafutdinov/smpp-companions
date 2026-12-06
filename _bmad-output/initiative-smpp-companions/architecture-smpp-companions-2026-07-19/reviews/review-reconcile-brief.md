@@ -2,7 +2,7 @@
 
 - **Workspace:** `architecture-smpp-companions-2026-07-19`
 - **Target:** `ARCHITECTURE-SPINE.md`
-- **Authority:** brief at `briefs/brief-smpp-companions-2026-07-18/brief.md` (+ `addendum.md`) — the product-framing authority (the PRD refines it; the spine defers to the PRD as the binding product contract)
+- **Authority:** brief at `briefs/brief-smpp-companions-2026-07-18/brief-smpp-companions-2026-07-18.md` (+ `addendum.md`) — the product-framing authority (the PRD refines it; the spine defers to the PRD as the binding product contract)
 - **Reviewer:** BRIEF RECONCILER
 - **Date:** 2026-07-19
 - **Verdict:** PASS-WITH-FINDINGS — the spine honors every load-bearing brief framing; the one stack addition (Spring Boot) is explicitly flagged as a cross-artifact item rather than silently diverged. Findings below are confirmations + finalize-tracking items; none is a spine defect.

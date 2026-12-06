@@ -3,7 +3,7 @@ title: Reconcile — Brief Addendum (source) vs PRD + PRD Addendum
 project: smpp-companions
 status: done
 role: reconcile-addendum
-source: _bmad-output/planning-artifacts/briefs/brief-smpp-companions-2026-07-18/addendum.md
+source: _bmad-output/initiative-smpp-companions/brief-smpp-companions-2026-07-18/addendum.md
 checked_against:
   - prd.md
   - addendum.md
@@ -113,7 +113,7 @@ This is a defensible framing choice (it is a deploy precondition, not a risk the
 
 ### F-4 — "library core, thin Docker wrapper" rationale is stale relative to the PRD's form-factor decision
 
-The source addendum's tech-stack rationale reads: "…keeping the **library-vs-container story clean (library core, thin Docker wrapper)**." The companion **brief.md** (`brief-smpp-companions-2026-07-18/brief.md`) also shipped "library" as a first-class deployment shape ("embed as a library, or run as a Docker image").
+The source addendum's tech-stack rationale reads: "…keeping the **library-vs-container story clean (library core, thin Docker wrapper)**." The companion **brief.md** (`brief-smpp-companions-2026-07-18/brief-smpp-companions-2026-07-18.md`) also shipped "library" as a first-class deployment shape ("embed as a library, or run as a Docker image").
 
 The PRD **deliberately changed the form-factor**: §5 / §8 / FR-DEPLOY-1 standardize on **"application (runnable JAR) + Docker image (packaging the same JAR)"** — no library deployment shape in v1. The "library" lives on only as an *internal* modularity goal (MAINT-2: "clean, separable, independently-tested module … structured for future extraction").
 

@@ -2,7 +2,7 @@
 
 - **Workspace:** `architecture-smpp-companions-2026-07-19`
 - **Target:** `ARCHITECTURE-SPINE.md`
-- **Authority:** PRD at `prds/prd-smpp-companions-2026-07-18/prd.md` (status: **final** — the binding product contract) + `addendum.md` (the *how*)
+- **Authority:** PRD at `prds/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md` (status: **final** — the binding product contract) + `addendum.md` (the *how*)
 - **Reviewer:** PRD RECONCILER
 - **Date:** 2026-07-19
 - **Verdict:** PASS-WITH-FINDINGS — every load-bearing PRD requirement is either landed in an AD, landed structurally, or explicitly carried in the Accepted-Risk Register / Deferred list, with one true contradiction (Mode B refusal) and one security-precision gap that a security-architect review (SM-2) will press on. Nothing load-bearing was silently dropped, but two items were quietly *weakened* and one explicit PRD sentence is contradicted.

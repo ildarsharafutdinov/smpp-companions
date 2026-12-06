@@ -214,10 +214,10 @@ Greenfield — no existing source. Structure follows the SPINE "Structural Seed"
 
 ### References
 
-- [Source: `_bmad-output/planning-artifacts/epics.md`#Starter Template (L135-148), Epic 1 (L347-355)]
-- [Source: `_bmad-output/planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/ARCHITECTURE-SPINE.md`#AD-7, AD-16, AD-17, AD-18, AD-22, AD-23, AD-27, AD-29, AD-30, AD-34; Stack; Consistency Conventions; Structural Seed]
-- [Source: `_bmad-output/planning-artifacts/architecture/architecture-smpp-companions-2026-07-19/walkthrough.md`#§7 module boundary, §8 verified stack]
-- [Source: `_bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/prd.md`#§6.1 FR-TRANSIT-4, §6.4 FR-DEPLOY-2/3, §7 NFRs (MAINT-1..5, SEC-4/5, COMP-2/3/4, REL-3, PERF-4), §8 Mode B, §10 constraints, §11 risks]
+- [Source: `_bmad-output/initiative-smpp-companions/archive-v6/epics.md`#Starter Template (L135-148), Epic 1 (L347-355)]
+- [Source: `_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/architecture-smpp-companions-2026-07-19.md`#AD-7, AD-16, AD-17, AD-18, AD-22, AD-23, AD-27, AD-29, AD-30, AD-34; Stack; Consistency Conventions; Structural Seed]
+- [Source: `_bmad-output/initiative-smpp-companions/architecture-smpp-companions-2026-07-19/walkthrough.md`#§7 module boundary, §8 verified stack]
+- [Source: `_bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/prd-smpp-companions-2026-07-18.md`#§6.1 FR-TRANSIT-4, §6.4 FR-DEPLOY-2/3, §7 NFRs (MAINT-1..5, SEC-4/5, COMP-2/3/4, REL-3, PERF-4), §8 Mode B, §10 constraints, §11 risks]
 - [Source: `_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md`#CODEC-030, CODEC-039, CODEC-040, CODEC-041, SEC-085, SEC-090, SEC-091, SEC-099, OBS-013, OBS-043, DEPLOY-014]
 - [Source: `_bmad-output/test-artifacts/test-design/smpp-companions-handoff.md`#E1/S1 codec mapping, risk-to-story, Q6 positive controls]
 
@@ -282,7 +282,7 @@ Modified:
 
 Pre-existing / verified (not authored here):
 - `gradlew`, `gradlew.bat`, `gradle/wrapper/*` (wrapper pins Gradle **9.6.1**; JDK-25-compatible)
-- `_bmad-output/implementation-artifacts/sprint-status.yaml` (status: ready-for-dev → in-progress → review)
+- `_bmad-output/initiative-smpp-companions/archive-v6/sprint-status.yaml` (status: ready-for-dev → in-progress → review)
 
 ## Change Log
 

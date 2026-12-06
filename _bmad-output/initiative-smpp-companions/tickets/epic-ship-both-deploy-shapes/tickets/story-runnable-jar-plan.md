@@ -8,7 +8,7 @@ route: 'dispatch'
 baseline_revision: b6de4929ae2930556125da1efb1569e00a396a50
 review_loop_iteration: 0
 context:
-  - {project-root}/_bmad-output/implementation-artifacts/epic-5-context.md
+  - {project-root}/_bmad-output/initiative-smpp-companions/archive-v6/epic-5-context.md
   - {project-root}/_bmad-output/test-artifacts/test-design/test-coverage-scenarios.md
 ---
 

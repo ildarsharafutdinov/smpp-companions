@@ -8,10 +8,10 @@ mode: incremental (each proposal approved individually, 2026-09-19)
 scope-classification: Moderate (backlog reorganization)
 status: approved (2026-09-19, owner "yes" at the correct-course final gate; artifacts applied same day)
 artifacts-to-edit:
-  - _bmad-output/planning-artifacts/epics.md
-  - _bmad-output/implementation-artifacts/sprint-status.yaml
-  - _bmad-output/implementation-artifacts/7-1-perf-validation-harness.md
-  - _bmad-output/planning-artifacts/prds/prd-smpp-companions-2026-07-18/addendum.md
+  - _bmad-output/initiative-smpp-companions/archive-v6/epics.md
+  - _bmad-output/initiative-smpp-companions/archive-v6/sprint-status.yaml
+  - _bmad-output/initiative-smpp-companions/archive-v6/7-1-perf-validation-harness.md
+  - _bmad-output/initiative-smpp-companions/prd-smpp-companions-2026-07-18/addendum.md
 ---
 
 # Sprint Change Proposal — Correctness-First Re-Prioritization (2026-09-19)
@@ -289,7 +289,7 @@ Appended after A6, end of file; `prd.md` untouched (status `final`):
      re-prioritization)
 
 *Owner direction 2026-09-19; ratified via
-`_bmad-output/planning-artifacts/sprint-change-proposal-2026-09-19.md`. No PRD
+`_bmad-output/initiative-smpp-companions/sprint-change-proposal-2026-09-19.md`. No PRD
 contract text changes — these notes scope and trace; they do not amend
 requirements.*
 

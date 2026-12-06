@@ -33,7 +33,7 @@ Technical depth that belongs downstream (PRD / architecture), kept out of the br
 ## Architecture (pointer, not re-derivation)
 
 The full security architecture lives in:
-`_bmad-output/brainstorming/brainstorm-smpp-security-proxy-2026-07-18/brainstorm-intent.md`
+`_bmad-output/initiative-smpp-companions/brainstorm-smpp-security-proxy-2026-07-18/brainstorm-intent.md`
 
 Coverage there: two-proxy topology (`legacy → forward proxy → reverse proxy → SMSC` + direct Mode B); deployment modes A/B/C (one-way TLS / plaintext / mTLS); password-grant forwarded end-to-end (legacy `system_id` == carrier `system_id`); trust consumed from **three roots** — the operator's OIDC authority provider, the operator's PKI / trust store, and the SMSC (sole password authority) *(brainstorm's unified-trust-root — provider == mTLS CA — is relaxed to three roots; user-confirmed in the architecture memlog)*; SMSC stateful (multi-bind under one `system_id`, session-affinity DLRs), reverse proxy stateless relay; forward proxy Mode C uses per-instance baked client certs (rotation = re-deploy).
 
