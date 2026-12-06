@@ -1,40 +1,40 @@
 installation:
-  version: 6.12.0
+  version: 6.12.4
   installDate: 2026-08-19T06:05:09.608Z
-  lastUpdated: 2026-09-05T06:53:02.504Z
+  lastUpdated: 2026-12-06T06:11:49.104Z
   installShims: true
 modules:
   - name: core
-    version: 6.12.0
+    version: 6.12.4
     installDate: 2026-08-19T06:05:09.380Z
-    lastUpdated: 2026-09-05T06:53:02.501Z
+    lastUpdated: 2026-12-06T06:11:49.102Z
     source: built-in
     npmPackage: null
     repoUrl: null
   - name: bmm
-    version: 6.12.0
+    version: 6.12.4
     installDate: 2026-08-19T06:05:09.411Z
-    lastUpdated: 2026-09-05T06:53:02.501Z
+    lastUpdated: 2026-12-06T06:11:49.102Z
     source: built-in
     npmPackage: null
     repoUrl: null
   - name: cis
     version: v0.3.2
     installDate: 2026-08-19T06:05:09.419Z
-    lastUpdated: 2026-09-05T06:53:02.503Z
+    lastUpdated: 2026-12-06T06:11:49.103Z
     source: external
     npmPackage: bmad-creative-intelligence-suite
     repoUrl: https://github.com/bmad-code-org/bmad-module-creative-intelligence-suite
-    channel: stable
+    channel: pinned
     sha: 97298b22fee1c7e482710d3a8414adb5cfccccd9
   - name: tea
-    version: v1.24.0
+    version: v1.27.2
     installDate: 2026-08-19T06:05:09.539Z
-    lastUpdated: 2026-09-05T06:53:02.504Z
+    lastUpdated: 2026-12-06T06:11:49.104Z
     source: external
     npmPackage: bmad-method-test-architecture-enterprise
     repoUrl: https://github.com/bmad-code-org/bmad-method-test-architecture-enterprise
-    channel: stable
-    sha: 7ba2130193c473b53d2e323b4da9a80697eef88e
+    channel: pinned
+    sha: d99ad29c62697c152e3393351406686d5bcd323c
 ides:
   - claude-code
